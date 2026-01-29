@@ -15,6 +15,8 @@
 | 4 | Study + logistics | Needs a place to study or reserve rooms and handle small needs (trash cans). | Confused by multiple systems. | Wants fewer steps and quick access (Bookeau/Bloque Neón + useful POIs). | Student learning campus processes and tools. |
 
 ### Journey Map
+<img width="995" height="806" alt="Campus Map Application Journey Map (2)" src="https://github.com/user-attachments/assets/50d6adee-9e1f-48c2-b2d8-001c74caaef7" />
+
 
 # MS3
 
