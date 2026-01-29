@@ -1,5 +1,3 @@
-# Sprint 1
-
 ## MS2
 
 ### Problem #1 (Made by William Pollock)
