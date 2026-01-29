@@ -1,4 +1,4 @@
-## MS2
+# MS2
 
 ### Problem #1 (Made by William Pollock)
 **Campus interactive map application**: Newcomers to the campus usually have difficulties getting around it and knowing where to go have lunch/coffee or finding nice places to study. An interactive map that includes these features, as well as being able to locate a building and/or showing the best way to get to it from the current location could really be helpful for them.
@@ -16,6 +16,6 @@
 
 ### Journey Map
 
-## MS3
+# MS3
 
-## MS4
+# MS4
