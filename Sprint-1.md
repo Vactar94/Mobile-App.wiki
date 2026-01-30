@@ -14,6 +14,14 @@
 | 3 | Finding lunch/coffee | Chooses the first place they see or what friends recommend. | Impatient, short on time, sometimes ends up in expensive places. | Wants to minimize time, cost, and distance, wants to go straight to the best option. | New student exploring options without references. |
 | 4 | Study + logistics | Needs a place to study or reserve rooms and handle small needs (trash cans). | Confused by multiple systems. | Wants fewer steps and quick access (Bookeau/Bloque Neón + useful POIs). | Student learning campus processes and tools. |
 
+### What/Why/How Method (Opportunities)
+| # | What | Why | How |
+|---|---|---|---|
+| 1 | Newcomers get lost when locating buildings/classrooms and rely on asking others. | They need confidence and speed to arrive on time and reduce stress. | Provide step-by-step navigation with clear landmarks, entrances, and “you are here” orientation. |
+| 2 | Generic maps don’t reflect real internal campus paths/shortcuts. | They need accurate fastest walking routes inside campus (walkways, access points). | Build campus-specific routing (shortest-time) with real walkways + re-routing when the user takes a different route. |
+| 3 | Students choose where to eat/study blindly and waste time or end up in crowded/expensive spots. | They need quick decision support based on distance, price, waiting time, and ambience. | Add POIs (food/study) with ratings + filters (price, quiet, crowd level, opening hours) and “near me” suggestions. |
+| 4 | Key services are fragmented (Bookeau / Bloque Neón) and small daily needs (such as trash cans) can be annoying if too complicated. | They want fewer steps and fast access to common actions and useful campus infrastructure. | Integrate deep links/shortcuts (for Bookeau and Bloque Neón) + show practical POIs (trash cans) on the map without too much clutter. |
+
 ### Journey Map
 <img width="995" height="806" alt="Campus Map Application Journey Map (2)" src="https://github.com/user-attachments/assets/50d6adee-9e1f-48c2-b2d8-001c74caaef7" />
 
