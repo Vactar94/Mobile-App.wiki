@@ -53,13 +53,13 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 #### Audio File
 [Audio File.mp3](https://github.com/user-attachments/files/24978758/Carrera.45.mp3)
 
-### What/Why/How Method (Insights)
-| # | What | Why | How |
-|---|---|---|---|
-| 1 | Newcomers get lost when locating buildings/classrooms and rely on asking others. | They need confidence and speed to arrive on time and reduce stress. | Provide step-by-step navigation with clear landmarks, entrances, and “you are here” orientation. |
-| 2 | Generic maps don’t reflect real internal campus paths/shortcuts. | They need accurate fastest walking routes inside campus (walkways, access points). | Build campus-specific routing (shortest-time) with real walkways + re-routing when the user takes a different route. |
-| 3 | Students choose where to eat/study blindly and waste time or end up in crowded/expensive spots. | They need quick decision support based on distance, price, waiting time, and ambience. | Add POIs (food/study) with ratings + filters (price, quiet, crowd level, opening hours) and “near me” suggestions. |
-| 4 | Key services are fragmented (Bookeau / Bloque Neón) and small daily needs (such as trash cans) can be annoying if too complicated. | They want fewer steps and fast access to common actions and useful campus infrastructure. | Integrate deep links/shortcuts (for Bookeau and Bloque Neón) + show practical POIs (trash cans) on the map without too much clutter. |
+### 4 Insights (What? How? Why? Who?)
+| # | Situation | What? | How? | Why? | Who? |
+|---|----------|-------|------|------|------|
+| 1 | Getting to first classes | Tries to find the correct building/classroom and often gets lost. | Feels stressed, asks others, checks phone repeatedly. | Wants to arrive on time and avoid the embarrassment of “not knowing”. | 1st-semester student with no campus mental map yet. |
+| 2 | Choosing the best route | Uses general maps and/or classmates to find shortcuts. | Gets frustrated when routes are inaccurate, depends on others. | Needs real internal campus paths (walkways/entrances) to save time. | Student with tight schedules between classes (or could also be running late). |
+| 3 | Finding lunch/coffee | Chooses the first place they see or what friends recommend. | Impatient, short on time, sometimes ends up in expensive places. | Wants to minimize time, cost, and distance, wants to go straight to the best option. | New student exploring options without references. |
+| 4 | Study + logistics | Needs a place to study or reserve rooms and handle small needs (trash cans). | Confused by multiple systems. | Wants fewer steps and quick access (Bookeau/Bloque Neón + useful POIs). | Student learning campus processes and tools. |
 
 
 #### Journey Map
