@@ -1,11 +1,17 @@
 # [MS2](https://github.com/Vactar94/Mobile-App/wiki/Sprint-1)
 
 
+***
+
 ### Selected Problems
 1. Campus Interactive Map Application - William Pollock
 2. University Gastronomic Offer - Daniel Reales
 3. Campus Interactive Map Application - Adrien Le Berre 
 4. Food waste rescue application - Nicolas Godoy
+
+
+***
+
 
 ### Problem #1 (Made by William Pollock)
 **Campus interactive map application**: Newcomers to the campus usually have difficulties getting around it and knowing where to go have lunch/coffee or finding nice places to study. An interactive map that includes these features, as well as being able to locate a building and/or showing the best way to get to it from the current location could really be helpful for them.
@@ -29,7 +35,7 @@
 | 3 | Students choose where to eat/study blindly and waste time or end up in crowded/expensive spots. | They need quick decision support based on distance, price, waiting time, and ambience. | Add POIs (food/study) with ratings + filters (price, quiet, crowd level, opening hours) and “near me” suggestions. |
 | 4 | Key services are fragmented (Bookeau / Bloque Neón) and small daily needs (such as trash cans) can be annoying if too complicated. | They want fewer steps and fast access to common actions and useful campus infrastructure. | Integrate deep links/shortcuts (for Bookeau and Bloque Neón) + show practical POIs (trash cans) on the map without too much clutter. |
 
-### Journey Map
+### Journey Map # 1
 <img width="995" height="806" alt="Campus Map Application Journey Map (2)" src="https://github.com/user-attachments/assets/50d6adee-9e1f-48c2-b2d8-001c74caaef7" />
 
 ### Problem #2 (Daniel Reales)
@@ -43,27 +49,16 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 
 #### Audio File
 
+#### Journey Map
 
 
 
-### Prototypes + Interview (Made by Adrien Le Berre) 
-**LogIn Sketch**
 
-<img width="544" height="911" alt="LogIn Sketch " src="https://github.com/user-attachments/assets/a4594953-bd26-4ea6-bfa1-2fbdc51b4e3f" />
+### Problem # 4 (Made by Adrien Le Berre) 
 
-**Map Sketch**
+Due to the interview weighing more than 10 MB, we had to put it inside the 'Code' section of the repository.
 
-<img width="634" height="897" alt="Map sketch" src="https://github.com/user-attachments/assets/a5e262c7-1b32-4e92-8a9b-ea36eaf925ab" />
-
-**Search Sketch**
-
-<img width="522" height="873" alt="Search Sketch" src="https://github.com/user-attachments/assets/0cf20307-4d25-422d-bc21-79a04b8444ba" />
-
-**(there's more sketches in the 'Code' section of the repository!)**
-
-Also, due to the interview weighing more than 10 MB, we had to put it inside the 'Code' section of the repository as well.
-
-## Problem #3 (Made by Nicolás Godoy)
+## Problem #4 (Made by Nicolás Godoy)
 
 **Food waste rescue application**: People in Bogotá frequently purchase food from restaurants, cafes, and bakeries, but notice significant amounts of perfectly good food being thrown away at the end of the day. An app that connects consumers with businesses to rescue excess food before disposal could help reduce waste, support local businesses, and provide affordable food options while addressing environmental concerns.
 
@@ -91,6 +86,22 @@ Also, due to the interview weighing more than 10 MB, we had to put it inside the
 
 Interview 
 due to the interview weight is too big, we had to put it also inside the 'Code' section of the repository.
+
+### Prototypes (Adrien Le Berre)
+
+**LogIn Sketch**
+
+<img width="544" height="911" alt="LogIn Sketch " src="https://github.com/user-attachments/assets/a4594953-bd26-4ea6-bfa1-2fbdc51b4e3f" />
+
+**Map Sketch**
+
+<img width="634" height="897" alt="Map sketch" src="https://github.com/user-attachments/assets/a5e262c7-1b32-4e92-8a9b-ea36eaf925ab" />
+
+**Search Sketch**
+
+<img width="522" height="873" alt="Search Sketch" src="https://github.com/user-attachments/assets/0cf20307-4d25-422d-bc21-79a04b8444ba" />
+
+**(there's more sketches in the 'Code' section of the repository!)**
 
 # MS3
 
