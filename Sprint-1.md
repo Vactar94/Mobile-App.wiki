@@ -36,6 +36,8 @@
 **University gastronomic offer**: There are a lot of different places for eating breakfast, lunch, snacks, desserts or drink some coffee around the university. But, is there a place where to find the diverse offer? The answer is sadly negative. This hinders the possibility of people to know new places, prevents the gastronomic offer diversification and obstructs the growth of establishments with potential. 
 Finally, nowadays the most powerful way in which a place can make itself known in the community is by voice to voice, using advertisements or being located on a concurrent place.
 
+#### Interview Structure
+[Interview_Structure_Daniel_Reales.pdf](https://github.com/user-attachments/files/24978581/Interview_Structure_Daniel_Reales.pdf)
 
 
 
