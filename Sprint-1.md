@@ -91,7 +91,11 @@ Due to the interview weighing more than 10 MB, we had to put it inside the 'Code
 Interview 
 due to the interview weight is too big, we had to put it also inside the 'Code' section of the repository.
 
+***
+
 ### Prototypes (Adrien Le Berre)
+
+#### Prototype Images
 
 **LogIn Sketch**
 
@@ -106,6 +110,10 @@ due to the interview weight is too big, we had to put it also inside the 'Code' 
 <img width="522" height="873" alt="Search Sketch" src="https://github.com/user-attachments/assets/0cf20307-4d25-422d-bc21-79a04b8444ba" />
 
 **(there's more sketches in the 'Code' section of the repository!)**
+
+#### Prototype Video
+
+
 
 # MS3
 
