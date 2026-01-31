@@ -83,7 +83,7 @@ Due to the interview weighing more than 10 MB, we had to put it inside the 'Code
 **Food waste rescue application**: People in Bogotá frequently purchase food from restaurants, cafes, and bakeries, but notice significant amounts of perfectly good food being thrown away at the end of the day. An app that connects consumers with businesses to rescue excess food before disposal could help reduce waste, support local businesses, and provide affordable food options while addressing environmental concerns.
 
 
-### 4 Insights (What? How? Why? Who?)
+#### 4 Insights (What? How? Why? Who?)
 
 | # | Situation | What? | How? | Why? | Who? |
 |---|-----------|-------|------|------|------|
@@ -93,7 +93,7 @@ Due to the interview weighing more than 10 MB, we had to put it inside the 'Code
 | 4 | Trusting rescued food | Needs reassurance before consuming leftover food from businesses. | Requires clear descriptions, photos, user reviews, preparation timestamps, and hygiene certifications. | Has concerns about food safety, freshness, and business reliability that must be addressed before purchase. | Risk-aware consumer who needs transparency and social proof to make informed decisions. |
 
 
-### What/Why/How Method (Opportunities)
+#### What/Why/How Method (Opportunities)
 
 | # | What | Why | How |
 |---|------|-----|-----|
@@ -105,7 +105,7 @@ Due to the interview weighing more than 10 MB, we had to put it inside the 'Code
 Interview 
 due to the interview weight is too big, we had to put it also inside the 'Code' section of the repository.
 
-# Interview Structure - Food Waste Rescue App
+#### Interview Structure - Food Waste Rescue App
 
 **Q1:** Tell me, what did you study and how usually do you spend your day in Bogotá?
 
