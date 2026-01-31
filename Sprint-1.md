@@ -56,10 +56,10 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 ### 4 Insights (What? How? Why? Who?)
 | # | Situation | What? | How? | Why? | Who? |
 |---|----------|-------|------|------|------|
-| 1 | Getting to first classes | Tries to find the correct building/classroom and often gets lost. | Feels stressed, asks others, checks phone repeatedly. | Wants to arrive on time and avoid the embarrassment of “not knowing”. | 1st-semester student with no campus mental map yet. |
-| 2 | Choosing the best route | Uses general maps and/or classmates to find shortcuts. | Gets frustrated when routes are inaccurate, depends on others. | Needs real internal campus paths (walkways/entrances) to save time. | Student with tight schedules between classes (or could also be running late). |
-| 3 | Finding lunch/coffee | Chooses the first place they see or what friends recommend. | Impatient, short on time, sometimes ends up in expensive places. | Wants to minimize time, cost, and distance, wants to go straight to the best option. | New student exploring options without references. |
-| 4 | Study + logistics | Needs a place to study or reserve rooms and handle small needs (trash cans). | Confused by multiple systems. | Wants fewer steps and quick access (Bookeau/Bloque Neón + useful POIs). | Student learning campus processes and tools. |
+| 1 | Finding a budget friendly quality spot to eat | Assesing where to grab a snack based on a student budget | Stressed about not overspending, but also stressed about the quality of the food | Wants to prevent overspending and not saving for leisure activities while balancing health considerations| 4th semester student that understands price dynamics on campus restaurants |
+| 2 | Sizing meals appropiately | Determining what the optimal size of the meal considering time of day is | Worried about eating a heavy snack that is going to impact mental performance | Academic performance is key, yet eating correctly is core to keep working sustainably. | Student that understands that the semester has to be approached in a holistic way considering health |
+| 3 | Finding new spots to go to | Determining what new places to grab food are ideal. | Worried about budget constraints, now sure about food quality | Appreciates different menus out of the ordinary 7-8 places he goes to| 4th semester student considering what other places he can go to |
+| 4 | Avoiding repeating bad eating habits | Looking for a trustworthy places to go to avoid past bad eating habits | Scared that new options will not satisfy minimum health standards  | Wants to avoid past bad experiences with non-quality food while considering budget constraints | 4th semester student that has learned from previous experiences eating in untrustworthy restaurants|
 
 
 #### Journey Map
