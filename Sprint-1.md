@@ -1,4 +1,4 @@
-# MS2
+[text](url)# MS2
 
 ### Problem #1 (Made by William Pollock)
 **Campus interactive map application**: Newcomers to the campus usually have difficulties getting around it and knowing where to go have lunch/coffee or finding nice places to study. An interactive map that includes these features, as well as being able to locate a building and/or showing the best way to get to it from the current location could really be helpful for them.
@@ -69,7 +69,7 @@ Also, due to the interview weighing more than 10 MB, we had to put it inside the
 | 4 | Trust barriers prevent adoption of food rescue services. | Users need social validation and business reliability verification before trying leftover food from unknown establishments. | Implement user reviews, business ratings, verification badges for reliable establishments, and community feedback showing positive experiences. |
 
 Interview 
-due to the interview weight is way too big, we had to put it also inside the 'Code' section of the repository.
+due to the interview weight is too big, we had to put it also inside the 'Code' section of the repository.
 
 # MS3
 
