@@ -39,6 +39,10 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 #### Interview Structure
 [Interview_Structure_Daniel_Reales.pdf](https://github.com/user-attachments/files/24978581/Interview_Structure_Daniel_Reales.pdf)
 
+#### Interview Summary
+
+#### Audio File
+
 
 
 
