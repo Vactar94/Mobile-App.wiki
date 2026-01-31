@@ -38,9 +38,9 @@
 
 <img width="522" height="873" alt="Search Sketch" src="https://github.com/user-attachments/assets/0cf20307-4d25-422d-bc21-79a04b8444ba" />
 
-### **(there's more in the 'Code' section of the repository!)**
+**(there's more sketches in the 'Code' section of the repository!)**
 
-### Interview
+Also, due to the interview weighing more than 10 MB, we had to put it inside the 'Code' section of the repository as well.
 
 
 
