@@ -208,8 +208,8 @@ Scenario B (I want to find where to eat or study nearby):
 | Step | User action | Screen | System response | Why this helps |
 |------|------------|--------|-----------------|----------------|
 | B1 | Goes to **Search** tab | Search | Sees categories: Favorites, Eat, Trash cans + search bar | Clear starting point for exploration |
-| B2 | Taps **Eat** | Search → Map/Results | Shows food POIs on map + quick list | Faster decision-making |
-| B3 | Uses search bar for “restaurant” | Search / Map | Filters results to food locations | Direct access to relevant POIs |
+| B2 | Taps **Eat** | Search -> Map/Results (planned idea) | Shows food POIs on map + quick list (planned idea) | Faster decision-making |
+| B3 | Uses search bar for “restaurant” | Search / Map | Filters results to food locations (planned idea) | Direct access to relevant POIs |
 
 Scenario C (I want everything in one place):
 | Step | User action | Screen | System response | Why this helps |
@@ -221,7 +221,7 @@ Scenario D (Basic account actions):
 | Step | User action | Screen | System response |
 |------|------------|--------|-----------------|
 | D1 | Opens **Profile** tab | Profile | Sees user info (name, code, email) + Settings/Log out |
-| D2 | Taps **Settings** | Settings page | Configure preferences (language, accessibility, etc.) |
+| D2 | Taps **Settings** | Settings page (planned) | Configure preferences (language, accessibility, etc.) |
 
 This prototype implements the main opportunities of this micro-sprint by:
 - Supporting direct **room/building search + route guidance** (Scenario A)
