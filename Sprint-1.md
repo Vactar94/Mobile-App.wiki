@@ -25,6 +25,26 @@
 ### Journey Map
 <img width="995" height="806" alt="Campus Map Application Journey Map (2)" src="https://github.com/user-attachments/assets/50d6adee-9e1f-48c2-b2d8-001c74caaef7" />
 
+### Prototypes + Interview (Made by Adrien Le Berre)
+### LogIn Sketch
+
+<img width="544" height="911" alt="LogIn Sketch " src="https://github.com/user-attachments/assets/a4594953-bd26-4ea6-bfa1-2fbdc51b4e3f" />
+
+### Map Sketch
+
+<img width="634" height="897" alt="Map sketch" src="https://github.com/user-attachments/assets/a5e262c7-1b32-4e92-8a9b-ea36eaf925ab" />
+
+### Search Sketch
+
+<img width="522" height="873" alt="Search Sketch" src="https://github.com/user-attachments/assets/0cf20307-4d25-422d-bc21-79a04b8444ba" />
+
+### **(there's more in the 'Code' section of the repository!)**
+
+### Interview
+
+
+
+
 
 # MS3
 
