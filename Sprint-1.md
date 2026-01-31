@@ -61,10 +61,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 | 3 | Finding new spots to go to | Determining what new places to grab food are ideal. | Worried about budget constraints, now sure about food quality | Appreciates different menus out of the ordinary 7-8 places he goes to| 4th semester student considering what other places he can go to |
 | 4 | Avoiding repeating bad eating habits | Looking for a trustworthy places to go to avoid past bad eating habits | Scared that new options will not satisfy minimum health standards  | Wants to avoid past bad experiences with non-quality food while considering budget constraints | 4th semester student that has learned from previous experiences eating in untrustworthy restaurants|
 
-
-#### Journey Map
-
-# Mateo's  Journey Map
+##### Mateo's  Journey Map
 
 | Stage of Journey | 1. Morning | 2. Lunch| 3. Evaluating Options| 4. Selection and Purchase| 5. Consumption  and QA |
 | :--- | :--- | :--- | :--- | :--- | :--- |
