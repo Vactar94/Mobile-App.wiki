@@ -94,6 +94,66 @@ Due to the interview weighing more than 10 MB, we had to put it inside the 'Code
 Interview 
 due to the interview weight is too big, we had to put it also inside the 'Code' section of the repository.
 
+# Interview Structure - Food Waste Rescue App
+
+**Q1:** Tell me, what did you study and how usually do you spend your day in Bogotá?
+
+**Purpose:** Get to know the interviewee, establish rapport, and understand their daily context.
+
+---
+
+**Q2:** Could you please tell me how often do you buy foods from restaurants, cafes, bakeries in a usually week?
+
+**Purpose:** Understand the interviewee's frequency of interaction with food establishments.
+
+---
+
+**Q3:** Can you please tell me if you have ever noticed that these places prepare more food than they actually sell or if they throw away food at the end of the day, and if you do, can you please describe me one situation?
+
+**Purpose:** Validate the problem existence through personal observation and gather specific examples.
+
+---
+
+**Q4:** How do you feel about this idea that these businesses produce extra food to meet demand, even if it ends up as waste at the end of the day?
+
+**Purpose:** Explore the interviewee's emotional response and perspective on the current business model.
+
+---
+
+**Q5:** Imagine a solution where food is only prepared after an order is placed. As a customer, how will that affect your experience? (waiting time, convenience, trust)
+
+**Purpose:** Test the made-to-order solution and understand user willingness to trade convenience for sustainability.
+
+---
+
+**Q6:** What about an app that lets you rescue excess food from nearby businesses before they throw it away. Would you be interested in using this kind of app? Why or why not?
+
+**Purpose:** Introduce the food rescue app concept and gauge initial interest and motivation.
+
+---
+
+**Q7:** What information will you need to see to feel comfortable taking that food? (type of food, when prepared, hygiene, reviews)
+
+**Purpose:** Identify required features and information needs to build user trust.
+
+---
+
+**Q8:** What concerns would you have about this app or about eating leftover food from businesses? (safety, quality, reliability, time)
+
+**Purpose:** Uncover potential barriers to adoption and risk factors that must be addressed.
+
+---
+
+**Q9:** If you could suggest one feature that this app must have for you to use it, what would it be?
+
+**Purpose:** Prioritize the most critical feature from the user's perspective.
+
+---
+
+**Q10:** Overall, do you think this type of app could reduce food waste in Bogotá in a meaningful way? Why?
+
+**Purpose:** Validate the solution's potential impact and effectiveness at scale.
+
 ***
 
 ### Prototypes (Adrien Le Berre)
