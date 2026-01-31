@@ -234,6 +234,10 @@ This prototype implements the main opportunities of this micro-sprint by:
 - Reducing fragmentation by placing **classes + schedule** in the same app (Scenario C)
 - Keeping the navigation consistent using a **persistent bottom tab bar** (all scenarios)
 
+#### Prototype Video:
+
+[Prototype Video](https://youtu.be/vqHn3OFwVmg)
+
 # MS3
 
 # MS4
