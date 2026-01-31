@@ -1,5 +1,12 @@
 # [MS2](https://github.com/Vactar94/Mobile-App/wiki/Sprint-1)
 
+
+### Selected Problems
+1. Campus Interactive Map Application - William Pollock
+2. University Gastronomic Offer - Daniel Reales
+3. Campus Interactive Map Application - Adrien Le Berre 
+4. Food waste rescue application - Nicolas Godoy
+
 ### Problem #1 (Made by William Pollock)
 **Campus interactive map application**: Newcomers to the campus usually have difficulties getting around it and knowing where to go have lunch/coffee or finding nice places to study. An interactive map that includes these features, as well as being able to locate a building and/or showing the best way to get to it from the current location could really be helpful for them.
 
