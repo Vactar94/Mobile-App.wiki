@@ -25,6 +25,14 @@
 ### Journey Map
 <img width="995" height="806" alt="Campus Map Application Journey Map (2)" src="https://github.com/user-attachments/assets/50d6adee-9e1f-48c2-b2d8-001c74caaef7" />
 
+### Problem #2 (Daniel Reales)
+**University gastronomic offer**: There are a lot of different places for eating breakfast, lunch, snacks, desserts or drink some coffee around the university. But, is there a place where to find the diverse offer? The answer is sadly negative. This hinders the possibility of people to know new places, prevents the gastronomic offer diversification and obstructs the growth of establishments with potential. 
+Finally, nowadays the most powerful way in which a place can make itself known in the community is by voice to voice, using advertisements or being located on a concurrent place.
+
+
+
+
+
 ### Prototypes + Interview (Made by Adrien Le Berre) 
 **LogIn Sketch**
 
