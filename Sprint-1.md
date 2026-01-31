@@ -185,9 +185,49 @@ due to the interview weight is too big, we had to put it also inside the 'Code' 
 
 **(there's more sketches in the 'Code' section of the repository!)**
 
-#### Prototype Video
+#### Solution Prototype Explanation
 
+This prototype focuses on helping newcomers navigate campus and quickly handle common campus tasks from a single app:
+- Search and discover campus places (food, sports, trash cans, favorite locations)
+- Locate rooms/buildings and get a suggested route
+- View classes list and weekly schedule
+- Manage basic user/account actions
 
+The first thing we did as a group in terms of brainstorming was making each member think of a scenario in which the app could be helpful. Ultimately, Daniel came up with Scenario A (I'm late and I need to find my classroom), Adrien came up with Scenario B (I want to find where to eat or study nearby), William came up with Scenario C (I want everything in one place), and Nicolás with Scenario D (Basic account actions).
+
+The following tables summarize the thought process each member had when developing their scenarios:
+
+Scenario A (I'm late and I need to find my classroom):
+| Step | User action | Screen | System response | Why this helps |
+|------|------------|--------|-----------------|----------------|
+| A1 | Opens the app and goes to **Map** tab | Map | Sees campus map + search (“Room, restaurant…”) | Gives immediate guidance |
+| A2 | Taps the search bar | Room search | Keyboard appears | Fast input with minimal steps |
+| A3 | Types a room code (e.g., **ML603**) and searches | Room search result | The map focuses and shows a highlighted route to the destination | Direct navigation reduces stress/guesswork |
+
+Scenario B (I want to find where to eat or study nearby):
+| Step | User action | Screen | System response | Why this helps |
+|------|------------|--------|-----------------|----------------|
+| B1 | Goes to **Search** tab | Search | Sees categories: Favorites, Eat, Trash cans + search bar | Clear starting point for exploration |
+| B2 | Taps **Eat** | Search → Map/Results | Shows food POIs on map + quick list | Faster decision-making |
+| B3 | Uses search bar for “restaurant” | Search / Map | Filters results to food locations | Direct access to relevant POIs |
+
+Scenario C (I want everything in one place):
+| Step | User action | Screen | System response | Why this helps |
+|------|------------|--------|-----------------|----------------|
+| C1 | Opens **Classes** tab | Classes list | Sees enrolled courses as cards | Quick access to course context |
+| C2 | Opens **Schedule** tab | Weekly schedule | Sees “Week of ___” grid (Mon–Sun) | Helps plan transitions between classes |
+
+Scenario D (Basic account actions):
+| Step | User action | Screen | System response |
+|------|------------|--------|-----------------|
+| D1 | Opens **Profile** tab | Profile | Sees user info (name, code, email) + Settings/Log out |
+| D2 | Taps **Settings** | Settings page | Configure preferences (language, accessibility, etc.) |
+
+This prototype implements the main opportunities of this micro-sprint by:
+- Supporting direct **room/building search + route guidance** (Scenario A)
+- Providing **campus POI discovery** through categories/search (Scenario B)
+- Reducing fragmentation by placing **classes + schedule** in the same app (Scenario C)
+- Keeping the navigation consistent using a **persistent bottom tab bar** (all scenarios)
 
 # MS3
 
