@@ -42,9 +42,34 @@
 
 Also, due to the interview weighing more than 10 MB, we had to put it inside the 'Code' section of the repository as well.
 
+## Problem #3 (Made by Nicolás Godoy)
 
+**Food waste rescue application**: People in Bogotá frequently purchase food from restaurants, cafes, and bakeries, but notice significant amounts of perfectly good food being thrown away at the end of the day. An app that connects consumers with businesses to rescue excess food before disposal could help reduce waste, support local businesses, and provide affordable food options while addressing environmental concerns.
 
+---
 
+## 4 Insights (What? How? Why? Who?)
+
+| # | Situation | What? | How? | Why? | Who? |
+|---|-----------|-------|------|------|------|
+| 1 | Observing food waste | Sees bakeries and restaurants throwing away bread and pastries at end of day even though they're still good. | Feels frustrated and disturbed, recognizes the waste is unnecessary. | Understands businesses want to be ready for customers but believes it creates unnecessary environmental impact. | University Students. |
+| 2 | Deciding to rescue food | Considers using an app to rescue excess food before it's thrown away. | Evaluates based on food safety information, preparation time, hygiene details, and business reliability. | Wants to reduce food waste and support local businesses while ensuring food quality and safety. | Environmentally conscious consumer who lacks time to cook at home. |
+| 3 | Waiting for sustainable food | Would accept longer waiting times if food is prepared to order rather than pre-made. | Willing to sacrifice convenience for environmental responsibility. | Values sustainable practices and wants to support businesses that reduce waste at the source. | Socially responsible consumer willing to adapt behavior for environmental causes. |
+| 4 | Trusting rescued food | Needs reassurance before consuming leftover food from businesses. | Requires clear descriptions, photos, user reviews, preparation timestamps, and hygiene certifications. | Has concerns about food safety, freshness, and business reliability that must be addressed before purchase. | Risk-aware consumer who needs transparency and social proof to make informed decisions. |
+
+---
+
+## What/Why/How Method (Opportunities)
+
+| # | What | Why | How |
+|---|------|-----|-----|
+| 1 | Users need detailed food safety information before rescuing leftover food. | They need confidence in food quality, freshness, and hygiene to overcome concerns about consuming restaurant leftovers. | Provide clear timestamps (when prepared), hygiene certifications, detailed food descriptions with photos, and "best before" indicators. |
+| 2 | Consumers want to support sustainable practices but lack direct channels. | They feel frustrated seeing daily food waste but have no way to intervene or contribute to solutions. | Create an app connecting users with nearby businesses offering excess food + ratings/reviews system for transparency and trust-building. |
+| 3 | Users prioritize environmental impact over convenience when clearly presented. | They are willing to wait longer or adjust habits if it meaningfully reduces waste and supports responsible business practices. | Integrate impact metrics (food saved, CO2 reduced) + highlight businesses using sustainable models (made-to-order, waste reduction programs). |
+| 4 | Trust barriers prevent adoption of food rescue services. | Users need social validation and business reliability verification before trying leftover food from unknown establishments. | Implement user reviews, business ratings, verification badges for reliable establishments, and community feedback showing positive experiences. |
+
+Interview 
+due to the interview weight is way too big, we had to put it also inside the 'Code' section of the repository.
 
 # MS3
 
