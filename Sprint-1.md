@@ -58,11 +58,13 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 ***
 
 
-### Problem # 4 (Made by Adrien Le Berre) 
+### Problem # 3 (Made by Adrien Le Berre)
+
+**Campus interactive map application**: Newcomers to the campus usually have difficulties getting around it and knowing where to go have lunch/coffee or finding nice places to study. An interactive map that includes these features, as well as being able to locate a building and/or showing the best way to get to it from the current location could really be helpful for them.
 
 Due to the interview weighing more than 10 MB, we had to put it inside the 'Code' section of the repository.
 
-## Problem #4 (Made by Nicolás Godoy)
+### Problem #4 (Made by Nicolás Godoy)
 
 **Food waste rescue application**: People in Bogotá frequently purchase food from restaurants, cafes, and bakeries, but notice significant amounts of perfectly good food being thrown away at the end of the day. An app that connects consumers with businesses to rescue excess food before disposal could help reduce waste, support local businesses, and provide affordable food options while addressing environmental concerns.
 
