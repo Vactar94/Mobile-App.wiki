@@ -17,7 +17,7 @@
 **Campus interactive map application**: Newcomers to the campus usually have difficulties getting around it and knowing where to go have lunch/coffee or finding nice places to study. An interactive map that includes these features, as well as being able to locate a building and/or showing the best way to get to it from the current location could really be helpful for them.
 
 ### Interview transcription
-[William Pollock - Interview GN 37.pdf](https://github.com/user-attachments/files/24926974/William.Pollock.-.Interview.GN.37.pdf)
+[William Pollock - Interview GN 37 (2).pdf](https://github.com/user-attachments/files/24979125/William.Pollock.-.Interview.GN.37.2.pdf)
 
 ### 4 Insights (What? How? Why? Who?)
 | # | Situation | What? | How? | Why? | Who? |
@@ -167,7 +167,7 @@ due to the interview weight is too big, we had to put it also inside the 'Code' 
 
 ***
 
-### Prototypes (Adrien Le Berre)
+### Prototypes (Blueprints by Adrien Le Berre)
 
 #### Prototype Images
 
