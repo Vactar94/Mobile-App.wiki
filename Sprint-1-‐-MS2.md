@@ -1,5 +1,3 @@
-# MS2
-
 ## Table of Contents
 - [Selected Problems](#selected-problems)
 - [Problem 1 — Campus Interactive Map (William Pollock)](#problem-1--campus-interactive-map-william-pollock)
