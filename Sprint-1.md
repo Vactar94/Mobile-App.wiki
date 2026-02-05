@@ -91,7 +91,6 @@ Newcomers to campus often struggle to navigate buildings, find places to eat/cof
 
 ### Interview Evidence
 **Note:** The interview file exceeded GitHub Wiki upload limits (>10 MB), so it was placed in the repository “Code” section instead.
-- Interview file: *(add the exact repo link here so it’s one click away)*
 
 ### Insights (What / How / Why / Who)
 
@@ -108,7 +107,6 @@ People in Bogotá frequently see restaurants, cafes, and bakeries discard perfec
 
 ### Interview Evidence
 **Note:** Due to file size limits, the interview was placed in the repository “Code” section.
-- Interview file: *(add the exact repo link here so it’s one click away)*
 
 #### Interview Structure (Questions + Purpose)
 | # | Question | Purpose |
