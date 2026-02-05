@@ -23,6 +23,7 @@
 ### Problem Statement
 Newcomers to campus often struggle to navigate buildings, find places to eat/coffee, and locate good study spots. This prevents them from having a comfortable time during their first few weeks at the university and from being able to access their wants/needs in an easier manner.
 
+### Interview Structure/Planning (MISSING!!!!!)
 
 ### Interview Evidence
 - Transcript (PDF): [William Pollock - Interview GN 37 (2).pdf](https://github.com/user-attachments/files/24979125/William.Pollock.-.Interview.GN.37.2.pdf)
@@ -43,7 +44,7 @@ Newcomers to campus often struggle to navigate buildings, find places to eat/cof
 | 3 | Students choose where to eat/study blindly and waste time or end up in crowded/expensive spots. | They need quick decision support based on distance, price, waiting time, and ambience. | Add POIs with ratings + filters (price, quiet, crowd level, opening hours) and “near me” suggestions. |
 | 4 | Key services are fragmented and small daily needs can be annoying if too complicated. | They want fewer steps and fast access to common actions and useful campus infrastructure. | Integrate deep links/shortcuts (Bookeau, Bloque Neón) + show practical POIs (e.g., trash cans) without clutter. |
 
-### Journey Map
+### Journey Map (ADD MORE PICTURES/DRAWINGS - MISSING!!!!!)
 <img width="995" height="806" alt="Campus Map Application Journey Map" src="https://github.com/user-attachments/assets/50d6adee-9e1f-48c2-b2d8-001c74caaef7" />
 
 ---
@@ -133,7 +134,8 @@ People in Bogotá frequently see restaurants, cafes, and bakeries discard perfec
 | 4 | Trust barriers prevent adoption. | Users need validation before trying unknown leftovers. | Verification badges + business ratings + community feedback and experiences. |
 
 ---
-
+## Brainstorming (MISSING!!!!!)
+---
 ## Prototypes / Blueprints (Adrien Le Berre)
 
 ### Prototype Images
