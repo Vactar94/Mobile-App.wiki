@@ -94,10 +94,10 @@ Newcomers to campus often struggle to navigate buildings, find places to eat/cof
 - Interview file: *(add the exact repo link here so it’s one click away)*
 
 ### Insights (What / How / Why / Who)
-*(Add when available — keep the same format as the other problems.)*
+
 
 ### Opportunities (What / Why / How)
-*(Add when available — keep the same format as the other problems.)*
+
 
 ---
 
