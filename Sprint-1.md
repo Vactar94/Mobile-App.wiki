@@ -239,5 +239,7 @@ This prototype implements the main opportunities of this micro-sprint by:
 [Prototype Video](https://youtu.be/vqHn3OFwVmg)
 
 # MS3
+<img width="1920" height="1080" alt="Empathy Map" src="https://github.com/user-attachments/assets/0c5f5e35-844a-456c-8b7e-1cb1cafc8987" />
+
 
 # MS4
