@@ -92,12 +92,6 @@ Newcomers to campus often struggle to navigate buildings, find places to eat/cof
 ### Interview Evidence
 **Note:** The interview file exceeded GitHub Wiki upload limits (>10 MB), so it was placed in the repository “Code” section instead.
 
-### Insights (What / How / Why / Who)
-
-
-### Opportunities (What / Why / How)
-
-
 ---
 
 ## Problem 4 — Food Waste Rescue App (Nicolás Godoy)
