@@ -10,28 +10,64 @@
 ## 1. Brainstorming process (evidence + ideas)
 
 ### 1.1 Process summary
-We started our ideation from the insights and opportunities discovered in MS2 (navigation stress for newcomers, difficulty finding food/study spots quickly, fragmented campus services, etc.). To make sure we were proposing a solution clearly better than current workarounds, we framed our ideation using **PAS (Problem + Alternatives = Solutions)**.
+We started our ideation from the insights and opportunities discovered in MS2 (navigation stress for newcomers, difficulty finding food/study spots quickly, fragmented campus services, etc.). To make sure we were proposing a solution clearly better than current workarounds, we framed our ideation using **PAS (Problem + Alternatives = Solution)**.
 
-Following the Design Thinking ideation guidance we got from the class, we explicitly did a divergence phase first, in which we generated a wide range of ideas and synthesized them later. Some of the rules we followed during the divergence were the following:
-- **"Yes, and..." mentality**: instead of instantly saying NO to some ideas, we thought it would be more positive to try to find suggestions/changes that we could make so that the idea could still be realistic and useful.
+Following the Design Thinking ideation guidance from class, we explicitly did a **divergence** phase first (generate many ideas) and then a **convergence** phase (synthesize and select).
 
-Evidence:
+#### Divergence (generate a wide range of ideas)
+During divergence we focused on generating multiple alternatives before evaluating them. We followed these rules:
 
-- **Quantity over quality**: Considering we're only in the brainstorming process, we thought it was appropriate to just think of as many ideas as possible without thinking too much about the quality of each singular idea.  This way, we were able to broaden our horizons and come up with more creative concepts that could be applied to the app.
+- **“Yes, and…” mentality:** instead of rejecting ideas immediately, we tried to improve them or combine them with other ideas so they could remain useful and realistic.
+- **Quantity over quality:** because this was early ideation, we prioritized generating many ideas without over-optimizing quality per idea.
 
-Evidence:
+**Evidence**:
+- EVIDENCE HERE!!!
+- EVIDENCE HERE!!!
 
-Some of the ideas generated were the following:
-- **Campus navigation**: room/building search, step-by-step route, "you-are-here" orientation, entrances/landmarks.
-- **Discover places**: categories for food/study/sports/trashcans + filters and favorites.
-- **One-stop campus companion**: combines map + classes + schedules so that users have everything in one place.
-- **Quick actions from profile**: account details + settings/logout (we could also add language/accessibility features in the future).
-- **Support features**: crowd/level quietness filters, opening hours, campus alerts, accessibility routes, "near me" suggestions.
+#### Convergence (group, prioritize, and select)
+After generating ideas, we moved into a convergence phase to narrow down the options. We used:
+
+- **Voting:** each member had three votes to select the ideas that best addressed the MS2 opportunities and were feasible to prototype.
+- **Four-categories evaluation:** we validated shortlisted ideas using:
+  - **Rational Choice** (most feasible/realistic)  
+  - **Most Likely to Delight** (most engaging for users)  
+  - **Darling** (team favorite)  
+  - **Long Shot** (high risk / high reward)
+
+**Evidence**:
+- EVIDENCE HERE!!!
+- EVIDENCE HERE!!!
+
 
 ### 1.2 Ideas derived from brainstorming
 
----
+#### Category legend
+- **RC** = Rational Choice  
+- **LD** = Most Likely to Delight  
+- **DA** = Darling  
+- **LS** = Long Shot  
 
+| ID | Idea | Short description | Target user need | Category |
+|---|---|---|---|---|
+| I1 | Room/building search | Search for a destination quickly from the main map. | “I’m late and need to find my classroom.” | RC |
+| I2 | Route guidance | Show a route to reach the destination. | Reduce stress + avoid getting lost. | RC |
+| I3 | Category discovery | Browse key places by category (Eat, Sports, Trashcans, Favorites). | “Where can I find X nearby?” | LD |
+| I4 | Favorites | Save places for quick access. | Faster repeat actions. | LD |
+| I5 | One-stop campus companion | Keep key campus tasks in one app to avoid switching tools. | Reduce fragmentation and context switching. | DA |
+| I6 | Classes list | Show courses as a simple list/cards. | Quick access to academic context. | RC |
+| I7 | Weekly schedule | Show a weekly calendar view. | Planning + transitions between classes. | RC |
+| I8 | Profile + settings/logout | Basic account actions (settings/logout). | Simple account management. | RC |
+| I9 | Support features (future) | Crowd/quietness, opening hours, alerts, accessibility routes, “near me”. | Better decisions and inclusivity. | LS |
+
+#### Shortlisted ideas (after convergence)
+After voting and applying the four-categories evaluation, we shortlisted the ideas that best matched our MS2 opportunities and were feasible to prototype:
+
+- Room/building search + route guidance (**RC**)  
+- Category-based discovery (Eat/Sports/Trashcans) + favorites (**LD**)  
+- Consolidation of daily tasks (Classes + Schedule) (**DA/RC**)  
+- Profile screen for basic account actions (**RC**)  
+
+---
 ## 2. Problem descriptions and decision process
 
 ### 2.1 Problem descriptions (final candidates)
