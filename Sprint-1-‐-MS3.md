@@ -44,6 +44,8 @@
 
 <img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/c900258a-238b-4236-9964-322d3dec5ddb" />
 
+**(I didn't put a picture of the student due to privacy reasons).**
+
 | **WHO are we empathizing with?** | Answer |
 |---|---|
 | Who is the person they want to understand? |  |
