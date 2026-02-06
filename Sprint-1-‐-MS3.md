@@ -40,12 +40,55 @@
 
 ### William Pollock - 1st Semester student
 [William Pollock - Empathy Map](https://github.com/user-attachments/files/25116911/William.Pollock.-.Empathy.Map_2026-02-06_01-10-24.pdf)
+
+
 <img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/c900258a-238b-4236-9964-322d3dec5ddb" />
 
-**WHO are we empathizing with?**
+| **WHO are we empathizing with?** | Answer |
+|---|---|
+| Who is the person they want to understand? |  |
+| What is the situation they are in? | | 
+| What is their role in the situation? | |
 
-|Who is the person we want to understand?|a |
-What is the situation they are in?| |
+| **What do they need to DO?** | Answer |
+|---|---|
+| What do they need to do differently? |  |
+| What job(s) do they want or need to get done? | | 
+| What decision(s) do they need to make? | |
+| How will we know they were succesful? | |
+
+| **What do they SEE?** | Answer |
+|---|---|
+| What do they see in the marketplace? |  |
+| What do they see in their immediate environment? | | 
+| What do they see others saying and doing? | |
+| What are they watching and reading? | |
+
+| **What do they SAY?** | Answer |
+|---|---|
+| What have we heard them say? |  |
+| What can we imagine them saying? | | 
+
+| **What do they DO?** | Answer |
+|---|---|
+| What do they do today? |  |
+| What behavior have we observed? | | 
+| What can we imagine them doing? | |
+
+| **What do they HEAR?** | Answer |
+|---|---|
+| What are they hearing others say? |  |
+| What are they hearing from friends? | | 
+| What are they hearing from colleagues? | |
+| What are they hearing second-hand? | |
+
+| **What do they THINK and FEEL?** | Answer |
+|---|---|
+| **PAINS**: What are their fears, frustrations, and anxieties? |  |
+| **GAINS**: What are their wants, needs, hopes and dreams? | |
+| What other thoughts and feelings might motivate their behavior? | |
+
+  
 
 
 ---
