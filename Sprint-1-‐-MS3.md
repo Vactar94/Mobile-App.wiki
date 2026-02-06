@@ -10,6 +10,23 @@
 ## 1. Brainstorming process (evidence + ideas)
 
 ### 1.1 Process summary
+We started our ideation from the insights and opportunities discovered in MS2 (navigation stress for newcomers, difficulty finding food/study spots quickly, fragmented campus services, etc.). To make sure we were proposing a solution clearly better than current workarounds, we framed our ideation using **PAS (Problem + Alternatives = Solutions)**.
+
+Following the Design Thinking ideation guidance we got from the class, we explicitly did a divergence phase first, in which we generated a wide range of ideas and synthesized them later. Some of the rules we followed during the divergence were the following:
+- **"Yes, and..." mentality**: instead of instantly saying NO to some ideas, we thought it would be more positive to try to find suggestions/changes that we could make so that the idea could still be realistic and useful.
+
+Evidence:
+
+- **Quantity over quality**: Considering we're only in the brainstorming process, we thought it was appropriate to just think of as many ideas as possible without thinking too much about the quality of each singular idea.  This way, we were able to broaden our horizons and come up with more creative concepts that could be applied to the app.
+
+Evidence:
+
+Some of the ideas generated were the following:
+**Campus navigation**: room/building search, step-by-step route, "you-are-here" orientation, entrances/landmarks.
+**Discover places**: categories for food/study/sports/trashcans + filters and favorites.
+**One-stop campus companion**: combines map + classes + schedules so that users have everything in one place.
+**Quick actions from profile**: account details + settings/logout (we could also add language/accessibility features in the future).
+**Support features**: crowd/level quietness filters, opening hours, campus alerts, accessibility routes, "near me" suggestions.
 
 ### 1.2 Ideas derived from brainstorming
 
