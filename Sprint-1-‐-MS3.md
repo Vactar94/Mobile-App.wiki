@@ -37,6 +37,9 @@
 ---
 
 ## 4. Empathy maps
+[William Pollock - Empathy Map](https://github.com/user-attachments/files/25116911/William.Pollock.-.Empathy.Map_2026-02-06_01-10-24.pdf)
+
+<img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/c900258a-238b-4236-9964-322d3dec5ddb" />
 
 ---
 
