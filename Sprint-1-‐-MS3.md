@@ -22,11 +22,11 @@ Evidence:
 Evidence:
 
 Some of the ideas generated were the following:
-**Campus navigation**: room/building search, step-by-step route, "you-are-here" orientation, entrances/landmarks.
-**Discover places**: categories for food/study/sports/trashcans + filters and favorites.
-**One-stop campus companion**: combines map + classes + schedules so that users have everything in one place.
-**Quick actions from profile**: account details + settings/logout (we could also add language/accessibility features in the future).
-**Support features**: crowd/level quietness filters, opening hours, campus alerts, accessibility routes, "near me" suggestions.
+- **Campus navigation**: room/building search, step-by-step route, "you-are-here" orientation, entrances/landmarks.
+- **Discover places**: categories for food/study/sports/trashcans + filters and favorites.
+- **One-stop campus companion**: combines map + classes + schedules so that users have everything in one place.
+- **Quick actions from profile**: account details + settings/logout (we could also add language/accessibility features in the future).
+- **Support features**: crowd/level quietness filters, opening hours, campus alerts, accessibility routes, "near me" suggestions.
 
 ### 1.2 Ideas derived from brainstorming
 
