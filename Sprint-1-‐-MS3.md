@@ -10,64 +10,65 @@
 ## 1. Brainstorming process (evidence + ideas)
 
 ### 1.1 Process summary
-We started our ideation from the insights and opportunities discovered in MS2 (navigation stress for newcomers, difficulty finding food/study spots quickly, fragmented campus services, etc.). To make sure we were proposing a solution clearly better than current workarounds, we framed our ideation using **PAS (Problem + Alternatives = Solution)**.
+We began brainstorming using the MS2 interview insights/opportunities as our input (newcomers get lost, difficulty finding places to eat/study quickly, and fragmented campus services). To ensure our ideas improved on current workarounds, we framed ideation using **PAS (Problem + Alternatives = Solution)**: we wrote the problem clearly, identified how users currently solve it (alternatives), and then generated solution ideas that add value beyond those alternatives.
 
-Following the Design Thinking ideation guidance from class, we explicitly did a **divergence** phase first (generate many ideas) and then a **convergence** phase (synthesize and select).
+We followed a **Divergence -> Convergence** workflow, applying techniques and rules discussed in class.
 
-#### Divergence (generate a wide range of ideas)
-During divergence we focused on generating multiple alternatives before evaluating them. We followed these rules:
+#### Divergence (generate many ideas)
+During divergence, our goal was to generate a wide range of possible solution directions before judging them. We followed two ideation rules:
 
-- **“Yes, and…” mentality:** instead of rejecting ideas immediately, we tried to improve them or combine them with other ideas so they could remain useful and realistic.
-- **Quantity over quality:** because this was early ideation, we prioritized generating many ideas without over-optimizing quality per idea.
+- **“Yes, and…” mentality:** instead of rejecting ideas immediately, we tried to build on them or adjust them to make them feasible and valuable.
+- **Quantity over quality:** we prioritized generating many options to broaden the design space, and postponed quality filtering to the convergence stage.
 
-**Evidence**:
+**Evidence:**  
+- EVIDENCE HERE!!!!!
+- EVIDENCE HERE!!!!!
+
+#### Convergence (group, prioritize, and shortlist)
+After divergence, we synthesized and narrowed the ideas into a shortlist by:
+- **Voting (3 votes per member):** each member selected the ideas they believed were most impactful and feasible to prototype.
+- **Four-categories evaluation:** we reviewed shortlisted ideas using:
+  - **RC — Rational Choice** (most feasible/realistic)
+  - **LD — Most Likely to Delight** (most engaging for users)
+  - **DA — Darling** (team favorite)
+  - **LS — Long Shot** (high risk / high reward)
+
+**Evidence:** 
 - EVIDENCE HERE!!!
 - EVIDENCE HERE!!!
 
-#### Convergence (group, prioritize, and select)
-After generating ideas, we moved into a convergence phase to narrow down the options. We used:
 
-- **Voting:** each member had three votes to select the ideas that best addressed the MS2 opportunities and were feasible to prototype.
-- **Four-categories evaluation:** we validated shortlisted ideas using:
-  - **Rational Choice** (most feasible/realistic)  
-  - **Most Likely to Delight** (most engaging for users)  
-  - **Darling** (team favorite)  
-  - **Long Shot** (high risk / high reward)
-
-**Evidence**:
-- EVIDENCE HERE!!!
-- EVIDENCE HERE!!!
-
+---
 
 ### 1.2 Ideas derived from brainstorming
+Below is the set of ideas produced during brainstorming, tagged with the “four categories” lens used during convergence.
 
-#### Category legend
-- **RC** = Rational Choice  
-- **LD** = Most Likely to Delight  
-- **DA** = Darling  
-- **LS** = Long Shot  
+**Category legend:** RC = Rational Choice · LD = Most Likely to Delight · DA = Darling · LS = Long Shot
 
 | ID | Idea | Short description | Target user need | Category |
 |---|---|---|---|---|
 | I1 | Room/building search | Search for a destination quickly from the main map. | “I’m late and need to find my classroom.” | RC |
-| I2 | Route guidance | Show a route to reach the destination. | Reduce stress + avoid getting lost. | RC |
-| I3 | Category discovery | Browse key places by category (Eat, Sports, Trashcans, Favorites). | “Where can I find X nearby?” | LD |
-| I4 | Favorites | Save places for quick access. | Faster repeat actions. | LD |
-| I5 | One-stop campus companion | Keep key campus tasks in one app to avoid switching tools. | Reduce fragmentation and context switching. | DA |
-| I6 | Classes list | Show courses as a simple list/cards. | Quick access to academic context. | RC |
-| I7 | Weekly schedule | Show a weekly calendar view. | Planning + transitions between classes. | RC |
-| I8 | Profile + settings/logout | Basic account actions (settings/logout). | Simple account management. | RC |
-| I9 | Support features (future) | Crowd/quietness, opening hours, alerts, accessibility routes, “near me”. | Better decisions and inclusivity. | LS |
+| I2 | Route guidance | Show the route to reach the destination. | Reduce stress + avoid getting lost. | RC |
+| I3 | Category discovery | Browse places by category (Eat, Study, Sports, Toilets/Trashcans, etc.). | “Where can I find X nearby?” | LD |
+| I4 | Favorites | Save places for quick access. | Faster repeat actions / personalization. | LD |
+| I5 | One-stop campus companion | Combine map + key campus tasks to reduce switching tools. | Reduce fragmentation and context switching. | DA |
+| I6 | Classes list | Show enrolled courses as a simple list/cards. | Quick access to academic context. | RC |
+| I7 | Weekly schedule | Weekly calendar view for planning transitions. | Planning + time management. | RC |
+| I8 | Profile + settings/logout | Basic account actions (settings/logout, preferences). | Simple account management. | RC |
+| I9 | Ratings & filters (future) | Filter by ratings, crowd/quietness, speed, opening hours. | Better decisions with less uncertainty. | LS |
+| I10 | Accessibility support (future) | Visual/auditory/motor-friendly design, accessible routes. | Inclusive navigation and use. | LS |
+| I11 | Visitor mode (future) | “Visitor” access with map-only / limited features. | Easy access for non-students. | LS |
 
-#### Shortlisted ideas (after convergence)
-After voting and applying the four-categories evaluation, we shortlisted the ideas that best matched our MS2 opportunities and were feasible to prototype:
+#### Shortlisted ideas that supported our final direction (Campus Map)
+After convergence, the ideas that most strongly supported the idea were:
 
 - Room/building search + route guidance (**RC**)  
-- Category-based discovery (Eat/Sports/Trashcans) + favorites (**LD**)  
+- Category-based discovery + favorites (**LD**)  
 - Consolidation of daily tasks (Classes + Schedule) (**DA/RC**)  
-- Profile screen for basic account actions (**RC**)  
+- Profile for basic account actions (**RC**)  
 
 ---
+
 ## 2. Problem descriptions and decision process
 
 ### 2.1 Problem descriptions (final candidates)
