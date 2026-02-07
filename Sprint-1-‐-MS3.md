@@ -102,47 +102,47 @@ After convergence, the ideas that most strongly supported the idea were:
 
 | **WHO are we empathizing with?** | Answer |
 |---|---|
-| Who is the person they want to understand? |  |
-| What is the situation they are in? | | 
-| What is their role in the situation? | |
+| Who is the person they want to understand? | We're trying to understand a 1st semester student who is adapting to university life. |
+| What is the situation they are in? | They're struggling due to the fact that they are not familiar with the university and its infrastructure. | 
+| What is their role in the situation? | Their role is trying to find help by asking other students and the monis. |
 
 | **What do they need to DO?** | Answer |
 |---|---|
-| What do they need to do differently? |  |
-| What job(s) do they want or need to get done? | | 
-| What decision(s) do they need to make? | |
-| How will we know they were succesful? | |
+| What do they need to do differently? | Something they could try is being more outgoing and willing to ask other people where they can find their classes. |
+| What job(s) do they want or need to get done? | Their main job is to get to know the campus better and to be able to get to class on time. | 
+| What decision(s) do they need to make? | Asking other people, seeing if they should wake up earlier (to have more time to find their classes) or staying after classes to walk around the campus. |
+| How will we know they were succesful? | When they're able to recognize where their classes are and being able to get to each one on time. |
 
 | **What do they SEE?** | Answer |
 |---|---|
-| What do they see in the marketplace? |  |
-| What do they see in their immediate environment? | | 
-| What do they see others saying and doing? | |
-| What are they watching and reading? | |
+| What do they see in the marketplace? | They see the opportunity of an app that could guide them to their classes (and other places outside campus) in the quickest time possible. |
+| What do they see in their immediate environment? | They see a lot of big buildings, each one with people constantly going in and out to their other classes.| 
+| What do they see others saying and doing? | They see other people going to their classes without any help (and they could also see other new people who are in the same spot as them).|
+| What are they watching and reading? | They're reading the signs on each building (to see their names). |
 
 | **What do they SAY?** | Answer |
 |---|---|
-| What have we heard them say? |  |
-| What can we imagine them saying? | | 
+| What have we heard them say? | "Where do I need to go now?" "What time is it?"  |
+| What can we imagine them saying? | "Am I already late?" "Should I ask for help?"| 
 
 | **What do they DO?** | Answer |
 |---|---|
-| What do they do today? |  |
-| What behavior have we observed? | | 
-| What can we imagine them doing? | |
+| What do they do today? |  When they arrive to the university, they try to look for the classroom they need to go to, but after trying on their own, they fail. They eventually get to the classroom late.|
+| What behavior have we observed? | Shyness (they took too long to ask someone else), and a lack of awareness (they could've arrived earlier to university to have more time to look for their classroom.)| 
+| What can we imagine them doing? | Reading all the signs they can find, asking other classmates/monis, running around different floors to find their classroom, etc.|
 
 | **What do they HEAR?** | Answer |
 |---|---|
-| What are they hearing others say? |  |
-| What are they hearing from friends? | | 
-| What are they hearing from colleagues? | |
-| What are they hearing second-hand? | |
+| What are they hearing others say? |  "Are you also late for class?" "I might get there late, sorry"|
+| What are they hearing from friends? | "I don't know where the classroom is either" "The classroom is over here, follow me"| 
+| What are they hearing from colleagues? | "Do you need help getting to your classroom? I could help you"|
+| What are they hearing second-hand? | "They seem so lost, do they know where to go?"|
 
 | **What do they THINK and FEEL?** | Answer |
 |---|---|
-| **PAINS**: What are their fears, frustrations, and anxieties? |  |
-| **GAINS**: What are their wants, needs, hopes and dreams? | |
-| What other thoughts and feelings might motivate their behavior? | |
+| **PAINS**: What are their fears, frustrations, and anxieties? | Feeling lost, getting late to class (they feel like they're going to leave a bad impression on the teachers and the other students), thinking that they'll never recognize their classrooms. |
+| **GAINS**: What are their wants, needs, hopes and dreams? | Being able to arrive to university and go directly to their first classroom, without having to ask anyone else for help/directions.|
+| What other thoughts and feelings might motivate their behavior? | Being confident that they will eventually memorize their schedules and get to class as soon as possible.|
 
   
 
