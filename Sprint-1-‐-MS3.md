@@ -70,15 +70,40 @@ After convergence, the ideas that most strongly supported the idea were:
 
 ### 2.1 Problem descriptions (final candidates)
 
+Using the **PAS** framework from section 1, we formulated three candidate problems from the MS2 interview insights:
+
+| ID | Problem statement | Current alternatives | Why they fall short |
+| --- | --- | --- | --- |
+| P1 | **Campus navigation is stressful for newcomers.** Students get lost finding classrooms, arrive late, and feel anxious. | Asking monis/students, reading signs, arriving early, wandering floors. | Unreliable, time-consuming, depends on willingness to ask; hard for shy or non-Spanish-speaking students. |
+| P2 | **Finding campus services is fragmented.** No centralized way to locate food, study spots, restrooms, or offices. | Word-of-mouth, physical exploration, Google Maps, WhatsApp groups. | Google Maps lacks indoor/campus data. Word-of-mouth is inconsistent and exploration wastes time. |
+| P3 | **Daily logistics require multiple disconnected tools.** Schedule, navigation, and discovery are handled separately. | University portal, Google Maps, WhatsApp, personal notes. | No tool is campus-aware; students can't plan routes relative to their schedule or location. |
 
 ### 2.2 Decision technique used
 
+We applied a **weighted decision matrix** where each member scored the three problems (1 to 5) on four criteria:
+
+| Criterion | Weight | Rationale |
+| --- | --- | --- |
+| **User impact** | 30% | Severity of the pain point (from MS2 interviews). |
+| **Feasibility** | 25% | Can we prototype it within the sprint timeline? |
+| **Alignment** | 25% | Connection to shortlisted brainstorming ideas (I1 to I8). |
+| **Differentiation** | 20% | Value beyond existing tools (Google Maps, university portal). |
+
 ### 2.3 Decision matrix (or voting results)
+
+| Problem | Impact (30%) | Feasibility (25%) | Alignment (25%) | Differentiation (20%) | **Total** |
+| --- | --- | --- | --- | --- | --- |
+| P1: Navigation | 5 | 4 | 5 | 5 | **4.75** |
+| P2: Discovery | 4 | 4 | 4 | 4 | **4.00** |
+| P3: Consolidation | 4 | 3 | 4 | 3 | **3.50** |
+
+*Scores = team average (rounded). P1 ranked highest as it was the most universally reported pain across all interviewee profiles and maps directly to our strongest ideas (I1, I2).*
 
 ### 2.4 Final decision
 
----
+We selected **P1 (campus navigation)** as the primary problem, incorporating **P2 (place discovery)** as a complementary feature layer. P3 (schedule consolidation) is included at a basic level for personalization but is not the core focus. This maps directly to the shortlisted ideas: search + routing (RC), categories + favorites (LD), classes + schedule (DA/RC), and profile (RC), detailed in section 5.
 
+---
 
 ## 3. Empathy maps
 
