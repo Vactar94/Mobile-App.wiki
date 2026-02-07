@@ -145,7 +145,9 @@ After convergence, the ideas that most strongly supported the idea were:
 | What other thoughts and feelings might motivate their behavior? | Being confident that they will eventually memorize their schedules and get to class as soon as possible.|
 
 
-Adrien Le Berre : Exchange Student empathy map : 
+### Adrien Le Berre - Exchange Student : 
+
+
 ![alt](https://github.com/Vactar94/Mobile-App/blob/main/empathy_map_exchange_student.png)
 | **WHO are we empathizing with?** | Answer |
 |---|---|
