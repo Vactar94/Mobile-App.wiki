@@ -261,3 +261,8 @@ Nicolas Godoy - 8th semester Student
 
 <img width="1800" height="1636" alt="CarolinaPersona drawio" src="https://github.com/user-attachments/assets/9c4d6346-69f6-4a79-aa53-ff8687550871" />
 
+### Daniel Reales - Claire
+<img width="1521" height="1636" alt="persona_2" src="https://github.com/user-attachments/assets/7fa32d99-494c-4110-b0f6-89354d4aedf5" />
+
+
+
