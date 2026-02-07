@@ -144,7 +144,19 @@ After convergence, the ideas that most strongly supported the idea were:
 | **GAINS**: What are their wants, needs, hopes and dreams? | Being able to arrive to university and go directly to their first classroom, without having to ask anyone else for help/directions.|
 | What other thoughts and feelings might motivate their behavior? | Being confident that they will eventually memorize their schedules and get to class as soon as possible.|
 
-  
+Adrien Le Berre : Exchange Student empathy map : 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+WHO are we empathizing with? | Answer
+-- | --
+Who is the person they want to understand? | We’re trying to understand a first-semester exchange student at Uniandes (Universidad de los Andes, Colombia) who is adapting to a new academic and cultural environment.
+What is the situation they are in? | They are struggling because they are not familiar with the Uniandes campus, its buildings, and infrastructure, while also dealing with a language barrier and a new country.
+What is their role in the situation? | Their role is to navigate the campus and find their classrooms, often by asking other students and university monitors (monis) for help.
+
+</body></html><!--EndFragment-->
+</body>
+</html>  
 
 
 ---
