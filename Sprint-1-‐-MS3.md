@@ -32,6 +32,8 @@ After divergence, we synthesized and narrowed the ideas into a shortlist by:
 **Evidence:** 
 <img width="1920" height="1080" alt="Brainstormin MobileApp" src="https://github.com/user-attachments/assets/72014b0a-9cac-4b42-8668-db56f959756e" />
 
+Link to board: https://www.canva.com/design/DAHAfyNfzdI/wekdk5_5xXPURRyIUSbYcA/view?utm_content=DAHAfyNfzdI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6e2e7b35cf
+
 
 ---
 
