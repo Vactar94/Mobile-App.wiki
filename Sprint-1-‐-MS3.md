@@ -193,7 +193,67 @@ After convergence, the ideas that most strongly supported the idea were:
 | **GAINS**: What are their wants, needs, hopes and dreams? | Being able to arrive at Uniandes and go directly to their classroom confidently without asking for directions.|
 | What other thoughts and feelings might motivate their behavior? | Wanting to feel independent and confident, and believing that with time they will memorize the campus and their schedule.|
 
----
+Nicolas Godoy - 8th semester Student
+
+<img width="579" height="706" alt="EM Nicolas G" src="https://github.com/user-attachments/assets/b59b4f4c-4f43-41d9-a3d6-6764b9a19dac" />
+
+### WHO are we empathizing with?
+
+| | Answer |
+|---|---|
+| **Who is the person we want to understand?** | An 8th semester student at Uniandes who is very busy with her thesis project and extracurricular activities. |
+| **What is the situation they are in?** | She is experiencing activity overload and needs to optimize her travel time between classes, project meetings, library, and administrative offices. |
+| **What is their role in the situation?** | Her role is to efficiently manage her limited time while completing multiple academic and professional responsibilities simultaneously. |
+
+### What do they need to DO?
+
+| | Answer |
+|---|---|
+| **What do they need to do differently?** | Better plan her daily routes, find available study spaces quickly, and reduce time wasted searching for places on campus. |
+| **What job(s) do they want or need to get done?** | Optimize her travel between multiple campus locations, find available study rooms without wasting time, and arrive on time to important meetings. |
+| **What decision(s) do they need to make?** | Decide which route to take to arrive faster, which study spaces to use based on availability and proximity, and whether she has enough time between activities. |
+| **How will we know they were successful?** | When she manages to fulfill all her daily activities without being late, reducing stress from commuting and maximizing her productive time. |
+
+### What do they SEE?
+
+| | Answer |
+|---|---|
+| **What do they see in the marketplace?** | She sees the opportunity for a tool that integrates campus navigation with her academic schedule to optimize her commutes and find services quickly. |
+| **What do they see in their immediate environment?** | She sees students running between buildings, occupied study rooms, long lines at cafeterias, and classmates who also look stressed about time. |
+| **What do they see others saying and doing?** | She sees other advanced students using shortcuts between buildings, saving favorite places on their phones, and coordinating meetings based on location. |
+| **What are they watching and reading?** | She constantly reads her schedule on her phone, checks WhatsApp messages from project groups, and consults Google Maps for off-campus locations. |
+
+### What do they SAY?
+
+| | Answer |
+|---|---|
+| **What have we heard them say?** | "I don't have time for this", "Where is there an available room?", "How long does it take from here to building X?", "I need to eat something quick between classes". |
+| **What can we imagine them saying?** | "I wish there was an app that told me where things are on campus", "I waste so much time looking for places", "I need to get to my next meeting in 10 minutes". |
+
+### What do they DO?
+
+| | Answer |
+|---|---|
+| **What do they do today?** | She constantly checks her schedule, walks fast between buildings, physically searches for available study rooms, and coordinates meetings without considering distances between locations. |
+| **What behavior have we observed?** | Time anxiety, constant multitasking (walking while checking her phone), frustration when she can't find available spaces, and tendency to skip meals due to lack of time. |
+| **What can we imagine them doing?** | Searching Google Maps for locations within campus, asking others about available places, saving notes on her phone about important locations, using multiple apps for different campus tasks. |
+
+### What do they HEAR?
+
+| | Answer |
+|---|---|
+| **What are they hearing others say?** | "The meeting is in 15 minutes at ML building", "There are no available rooms at SD", "Do you know where X's office is?", "I was late again". |
+| **What are they hearing from friends?** | "We need to optimize schedules better", "Use this shortcut between buildings", "We should meet somewhere more central". |
+| **What are they hearing from colleagues?** | "We need a better way to organize meeting spaces", "I always arrive late because the campus is so big", "I didn't know that place existed". |
+| **What are they hearing second-hand?** | "Senior students are always stressed", "She's always running from one place to another", "We need better campus navigation tools". |
+
+### What do they THINK and FEEL?
+
+| | Answer |
+|---|---|
+| **PAINS: What are their fears, frustrations, and anxieties?** | Frustration from wasting time on unnecessary commutes, anxiety about being late to important meetings, stress from not finding available spaces when needed, feeling of inefficiency in time management, worry about not being able to fulfill all responsibilities. |
+| **GAINS: What are their wants, needs, hopes and dreams?** | Being able to plan her daily routes efficiently, quickly find available study spaces and services, significantly reduce time wasted in transit, feel in control of her schedule, be able to fulfill all responsibilities without excessive stress. |
+| **What other thoughts and feelings might motivate their behavior?** | Desire to graduate successfully, ambition to make the most of her last months at university, need to maintain good academic performance, motivation to complete her thesis project outstandingly, aspiration to balance academic and personal life efficiently. |
 
 ## 5. Personas
 
