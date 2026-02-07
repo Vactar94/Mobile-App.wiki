@@ -1,9 +1,9 @@
 ## Table of Contents
 - [1. Brainstorming process (evidence + ideas)](#1-brainstorming-process-evidence--ideas)
 - [2. Problem descriptions and decision process](#2-problem-descriptions-and-decision-process)
-- [3. Selected solution description](#3-selected-solution-description)
-- [4. Empathy maps](#4-empathy-maps)
-- [5. Personas](#5-personas)
+- [3. Empathy maps](#3-empathy-maps)
+- [4. Personas](#4-personas)
+- [5. Selected solution description](#5-selected-solution-description)
 
 ---
 
@@ -78,14 +78,6 @@ After convergence, the ideas that most strongly supported the idea were:
 
 ---
 
-## 3. Selected solution description
-
-### 3.1 Solution overview
-
-### 3.2 How the solution works
-
-### 3.3 Scope
----
 
 ## 4. Empathy maps
 
