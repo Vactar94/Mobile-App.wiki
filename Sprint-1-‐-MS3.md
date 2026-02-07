@@ -80,28 +80,19 @@ Using the **PAS** framework from section 1, we formulated three candidate proble
 
 ### 2.2 Decision technique used
 
-We applied a **weighted decision matrix** where each member scored the three problems (1 to 5) on four criteria:
+We used voting as our convergence technique. Each team member received 3 points and placed them on the problem statements they considered most impactful.
 
-| Criterion | Weight | Rationale |
-| --- | --- | --- |
-| **User impact** | 30% | Severity of the pain point (from MS2 interviews). |
-| **Feasibility** | 25% | Can we prototype it within the sprint timeline? |
-| **Alignment** | 25% | Connection to shortlisted brainstorming ideas (I1 to I8). |
-| **Differentiation** | 20% | Value beyond existing tools (Google Maps, university portal). |
+### 2.3 Voting results
 
-### 2.3 Decision matrix (or voting results)
-
-| Problem | Impact (30%) | Feasibility (25%) | Alignment (25%) | Differentiation (20%) | **Total** |
-| --- | --- | --- | --- | --- | --- |
-| P1: Navigation | 5 | 4 | 5 | 5 | **4.75** |
-| P2: Discovery | 4 | 4 | 4 | 4 | **4.00** |
-| P3: Consolidation | 4 | 3 | 4 | 3 | **3.50** |
-
-*Scores = team average (rounded). P1 ranked highest as it was the most universally reported pain across all interviewee profiles and maps directly to our strongest ideas (I1, I2).*
+| Problem | Votes |
+| --- | --- |
+| P1: Navigation | 7 |
+| P2: Discovery | 3 |
+| P3: Consolidation | 2 |
 
 ### 2.4 Final decision
 
-We selected **P1 (campus navigation)** as the primary problem, incorporating **P2 (place discovery)** as a complementary feature layer. P3 (schedule consolidation) is included at a basic level for personalization but is not the core focus. This maps directly to the shortlisted ideas: search + routing (RC), categories + favorites (LD), classes + schedule (DA/RC), and profile (RC), detailed in section 5.
+We selected **P1 (campus navigation)** as the primary problem, incorporating **P2 (place discovery)** as a complementary feature. P3 (schedule consolidation) is included at a basic level for personalization but is not the core focus. This maps directly to the shortlisted ideas: search + routing (RC), categories + favorites (LD), classes + schedule (DA/RC), and profile (RC), detailed in section 5.
 
 ---
 
