@@ -20,10 +20,6 @@ During divergence, our goal was to generate a wide range of possible solution di
 - **“Yes, and…” mentality:** instead of rejecting ideas immediately, we tried to build on them or adjust them to make them feasible and valuable.
 - **Quantity over quality:** we prioritized generating many options to broaden the design space, and postponed quality filtering to the convergence stage.
 
-**Evidence:**  
-- EVIDENCE HERE!!!!!
-- EVIDENCE HERE!!!!!
-
 #### Convergence (group, prioritize, and shortlist)
 After divergence, we synthesized and narrowed the ideas into a shortlist by:
 - **Voting (3 votes per member):** each member selected the ideas they believed were most impactful and feasible to prototype.
@@ -34,8 +30,7 @@ After divergence, we synthesized and narrowed the ideas into a shortlist by:
   - **LS — Long Shot** (high risk / high reward)
 
 **Evidence:** 
-- EVIDENCE HERE!!!
-- EVIDENCE HERE!!!
+<img width="1920" height="1080" alt="Brainstormin MobileApp" src="https://github.com/user-attachments/assets/72014b0a-9cac-4b42-8668-db56f959756e" />
 
 
 ---
