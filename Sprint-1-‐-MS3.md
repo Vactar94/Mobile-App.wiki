@@ -196,3 +196,8 @@ After convergence, the ideas that most strongly supported the idea were:
 ---
 
 ## 5. Personas
+
+### William Pollock - Carolina Gómez
+
+<img width="1521" height="1636" alt="CarolinaPersona drawio" src="https://github.com/user-attachments/assets/9c4d6346-69f6-4a79-aa53-ff8687550871" />
+
