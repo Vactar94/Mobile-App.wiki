@@ -70,6 +70,7 @@ After convergence, the ideas that most strongly supported the idea were:
 
 ### 2.1 Problem descriptions (final candidates)
 
+
 ### 2.2 Decision technique used
 
 ### 2.3 Decision matrix (or voting results)
@@ -79,7 +80,11 @@ After convergence, the ideas that most strongly supported the idea were:
 ---
 
 
-## 4. Empathy maps
+## 3. Empathy maps
+
+_Note: As per the indication in BN we developed the same number of empathy maps that the ones required by groups of 3_
+<img width="798" height="225" alt="Screenshot From 2026-02-07 02-44-39" src="https://github.com/user-attachments/assets/3a69ec15-a93b-438a-a64c-3f1598899e95" />
+
 
 ### William Pollock - 1st Semester student
 [William Pollock - Empathy Map](https://github.com/user-attachments/files/25116911/William.Pollock.-.Empathy.Map_2026-02-06_01-10-24.pdf)
@@ -244,7 +249,7 @@ Nicolas Godoy - 8th semester Student
 | **GAINS: What are their wants, needs, hopes and dreams?** | Being able to plan her daily routes efficiently, quickly find available study spaces and services, significantly reduce time wasted in transit, feel in control of her schedule, be able to fulfill all responsibilities without excessive stress. |
 | **What other thoughts and feelings might motivate their behavior?** | Desire to graduate successfully, ambition to make the most of her last months at university, need to maintain good academic performance, motivation to complete her thesis project outstandingly, aspiration to balance academic and personal life efficiently. |
 
-## 5. Personas
+## 4. Personas
 
 ### William Pollock - Carolina Gómez
 
@@ -252,6 +257,25 @@ Nicolas Godoy - 8th semester Student
 
 ### Daniel Reales - Claire
 <img width="1521" height="1636" alt="persona_2" src="https://github.com/user-attachments/assets/7fa32d99-494c-4110-b0f6-89354d4aedf5" />
+
+# 5. Selected solution description
+
+Following the shortlisted ideas that we discussed earlier, namely:
+
+- Room/building search + route guidance (**RC**)  
+- Category-based discovery + favorites (**LD**)  
+- Consolidation of daily tasks (Classes + Schedule) (**DA/RC**)  
+- Profile for basic account actions (**RC**)  
+
+### 5.1 Solution overview
+
+Our solutions aims to be an integral tool that focuses on the 2 main core pain points that people encounter when facing discovery of campus: 1. Search for a particular building and 2. Offering aid such that routine displacements are supported with complementary useful information such as discovery of places and place recommendations.
+
+### 5.2 How the solution works
+
+There are two type of users: occasional people visiting university and students that require constant information about physical infrastructure integrated to their particular needs. Considering both of this users, the search feature covers basic functionality for occasional users that need guidance in displacements. The app should be capable of providing A to B instructions from points in university and a basic showcase of relevant points of interests such as bathrooms, emergency exits and food courts. For students, integration with calendar and classes allows the application to offer a tailored experience based on the places they will likely frequent more due to the classroom assignments. Also, the favorites feature allows for recommendation systems for other students that are nearby with similar characteristics
+
+---
 
 
 
