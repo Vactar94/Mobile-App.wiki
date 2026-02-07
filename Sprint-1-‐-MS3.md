@@ -144,20 +144,52 @@ After convergence, the ideas that most strongly supported the idea were:
 | **GAINS**: What are their wants, needs, hopes and dreams? | Being able to arrive to university and go directly to their first classroom, without having to ask anyone else for help/directions.|
 | What other thoughts and feelings might motivate their behavior? | Being confident that they will eventually memorize their schedules and get to class as soon as possible.|
 
+
 Adrien Le Berre : Exchange Student empathy map : 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-WHO are we empathizing with? | Answer
--- | --
-Who is the person they want to understand? | We’re trying to understand a first-semester exchange student at Uniandes (Universidad de los Andes, Colombia) who is adapting to a new academic and cultural environment.
-What is the situation they are in? | They are struggling because they are not familiar with the Uniandes campus, its buildings, and infrastructure, while also dealing with a language barrier and a new country.
-What is their role in the situation? | Their role is to navigate the campus and find their classrooms, often by asking other students and university monitors (monis) for help.
+![alt](https://github.com/Vactar94/Mobile-App/blob/main/empathy_map_exchange_student.png)
+| **WHO are we empathizing with?** | Answer |
+|---|---|
+| Who is the person they want to understand? | We're trying to understand a **first-semester exchange student at Uniandes (Universidad de los Andes, Colombia)** who is adapting to university life in a new country. |
+| What is the situation they are in? | They're struggling because they are **not familiar with the Uniandes campus, its buildings, and its infrastructure**, and they are also adapting to a new culture and language. | 
+| What is their role in the situation? | Their role is trying to find their classrooms and navigate campus, often by asking other students and the monis for help. |
 
-</body></html><!--EndFragment-->
-</body>
-</html>  
+| **What do they need to DO?** | Answer |
+|---|---|
+| What do they need to do differently? | Something they could try is asking for help earlier, preparing their routes in advance, and arriving to campus earlier. |
+| What job(s) do they want or need to get done? | Their main job is to get to know the Uniandes campus better and to be able to get to class on time. | 
+| What decision(s) do they need to make? | Asking other people, deciding if they should wake up earlier to have more time to find their classes, or staying after classes to walk around campus. |
+| How will we know they were succesful? | When they're able to recognize where their classes are and can get to each one on time without stress. |
 
+| **What do they SEE?** | Answer |
+|---|---|
+| What do they see in the marketplace? | They see the opportunity for a campus navigation app that could guide them to their classes in the quickest way possible. |
+| What do they see in their immediate environment? | They see many large buildings, crowded pathways, and students constantly moving between classes.| 
+| What do they see others saying and doing? | They see other students going to their classes confidently without help, and some new students who look just as lost as they are.|
+| What are they watching and reading? | They're reading the signs on each building, room numbers, and their class schedule on their phone. |
+
+| **What do they SAY?** | Answer |
+|---|---|
+| What have we heard them say? | "Where is this classroom?" "What time is it?"  |
+| What can we imagine them saying? | "Am I already late?" "Should I ask for help?"| 
+
+| **What do they DO?** | Answer |
+|---|---|
+| What do they do today? | When they arrive at Uniandes, they try to look for the classroom on their own, get confused, and eventually arrive late after asking for help.|
+| What behavior have we observed? | Shyness (they take too long to ask someone), stress, and a lack of awareness about how much time it takes to move across campus.| 
+| What can we imagine them doing? | Reading all the signs they can find, asking classmates and monis, running between buildings, and going up and down different floors to find their classroom.|
+
+| **What do they HEAR?** | Answer |
+|---|---|
+| What are they hearing others say? | "Are you also late for class?" "I might get there late, sorry."|
+| What are they hearing from friends? | "I don't know where the classroom is either." "Follow me, I think it's over here."| 
+| What are they hearing from colleagues? | "Do you need help getting to your classroom? I can show you."|
+| What are they hearing second-hand? | "They look so lost." "Exchange students always struggle at first."|
+
+| **What do they THINK and FEEL?** | Answer |
+|---|---|
+| **PAINS**: What are their fears, frustrations, and anxieties? | Feeling lost on campus, arriving late to class, being judged by teachers and classmates, and worrying they will never learn where everything is. |
+| **GAINS**: What are their wants, needs, hopes and dreams? | Being able to arrive at Uniandes and go directly to their classroom confidently without asking for directions.|
+| What other thoughts and feelings might motivate their behavior? | Wanting to feel independent and confident, and believing that with time they will memorize the campus and their schedule.|
 
 ---
 
