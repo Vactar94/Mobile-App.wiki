@@ -22,7 +22,7 @@
 
 ### 2.1 Existing personas (from MS3)
 
-### 2.2 NEW Analytics Persona (required) — “Sofía Ramírez”
+### 2.2 NEW Analytics Persona
 
 ---
 
@@ -30,7 +30,7 @@
 
 ### 3.1 PAS overview
 
-### 3.2 PAS entries (≥ 6 for groups of 3)
+### 3.2 PAS entries
 
 ---
 
