@@ -11,11 +11,21 @@
 ## 1. Problem and proposed solution
 
 ### 1.1 Selected problem
+From our MS2/MS3 insights, the core problem we address is:
+- **Campus navegation is stressful and time-consuming**, especially when users must find **specific classrooms** quickly or move between multiple buildings with limited time.
+
+**Why this matters to us**
+- Late arrivals + stress for newcomers
+- Time waste, inefficiency for busy students
+- Visitors have a a poor first-time campus experience
 
 ### 1.2 Proposed solution (overview)
-
-### 1.3 Scope for MS4
-
+A campus-aware map app that supports:
+- **Room/building search**
+- **Route guidance** (A -> B inside campus)
+- **Place discovery** by category (Food/Study/Services)
+- **Favorites**
+- **Basic schedule/classes integration** to reduce tool-switching
 ---
 
 ## 2. Personas
