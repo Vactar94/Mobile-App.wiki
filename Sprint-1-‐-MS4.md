@@ -45,6 +45,7 @@ A campus-aware map app that supports:
 ### William Pollock - Martina Martínez
 
 <img width="1521" height="1636" alt="AnalyticsPersona drawio" src="https://github.com/user-attachments/assets/96bb6529-9358-4b52-a3c5-26b7149d0734" />
+
 ---
 
 ## 3. PAS diagram (Problems-Alternatives-Solutions)
