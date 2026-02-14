@@ -56,8 +56,8 @@ A campus-aware map app that supports:
 
 ---
 
-## 4. Context Canvas
-
+## 4. Context Canvas (Daniel Reales)
+<img width="2397" height="1275" alt="drawio" src="https://github.com/user-attachments/assets/0719e2a0-d422-4a9b-a072-968212be8e7c" />
 
 ---
 
@@ -96,4 +96,5 @@ A campus-aware map app that supports:
 ---
 
 ## 6. VD Map
+
 
