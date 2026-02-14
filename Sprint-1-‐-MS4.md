@@ -58,9 +58,6 @@ A campus-aware map app that supports:
 
 ## 4. Context Canvas
 
-### 4.1 Context Canvas summary
-
-### 4.2 Context elements (table)
 
 ---
 
@@ -72,6 +69,3 @@ A campus-aware map app that supports:
 
 ## 6. VD Map
 
-### 6.1 VD Map explanation
-
-### 6.2 VD Map (table version)
