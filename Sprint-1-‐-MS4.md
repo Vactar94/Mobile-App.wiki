@@ -48,11 +48,9 @@ A campus-aware map app that supports:
 
 ---
 
-## 3. PAS diagram (Problems-Alternatives-Solutions)
-
-### 3.1 PAS overview
-
-### 3.2 PAS entries
+## 3. PAS diagram/PAS list (Problems-Alternatives-Solutions)
+<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/f77f1992-39da-40dc-9242-507a306bdd12" />
+<img width="1920" height="1080" alt="2" src="https://github.com/user-attachments/assets/222e42cb-923d-445b-84e8-51e5dc2f1ec6" />
 
 ---
 
