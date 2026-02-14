@@ -63,12 +63,11 @@ A campus-aware map app that supports:
 
 ## 5. Business questions (10)
 
-Business Questions
-** Type 1: App's Telemetry (1 question) **
+**Type 1: App's Telemetry (1 question)**
 
 - How many users download the app per semester?
 
-** Type 2: Direct User Experience Improvement (4 questions) **
+**Type 2: Direct User Experience Improvement (4 questions)**
 
 - What are the students' moving patterns around the campus?
 
@@ -78,7 +77,7 @@ Business Questions
 
 - What are the main features used in the long term?
 
-** Type 3: New or Deprecated/Updated Features (3 questions) **
+**Type 3: New or Deprecated/Updated Features (3 questions)**
 
 - How does the student discover the app (QR code, given by university, searching on internet, other students)?
 
@@ -86,11 +85,11 @@ Business Questions
 
 - Which features of the app are rarely or never used by students?
 
-** Type 4: Benefits from Data (1 question) **
+**Type 4: Benefits from Data (1 question)**
 
 - What predictive insights can we derive from students' route data to recommend personalized shortcuts or alternative paths?
 
-** Type 5: Complex Multi-Type Combination (1 question) (Type 1,3 & 4) **
+**Type 5: Complex Multi-Type Combination (1 question) (Type 1,3 & 4)**
 
 - How can we leverage user behavior analytics and telemetry data to predict peak campus navigation times and proactively optimize app performance while improving route recommendations?
 
