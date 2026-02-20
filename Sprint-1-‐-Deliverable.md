@@ -1,1 +1,303 @@
-a
+## Table of Contents
+- [1. Selected problem and proposed solution](#1-selected-problem-and-proposed-solution)
+- [2. Business model and value proposition](#2-business-model-and-value-proposition)
+- [3. PAS (Problems-Alternatives-Solutions)](#3-pas-problemsalternativessolutions)
+- [4. Context Canvas](#4-context-canvas)
+- [5. Personas](#5-personas)
+- [6. Empathy Maps](#6-empathy-maps)
+- [7. Business Questions (14)](#7-business-questions-14)
+- [8. VD Map](#8-vd-map)
+- [9. Functional Scenarios](#9-functional-scenarios)
+- [10. Quality Scenarios](#10-quality-scenarios)
+- [11. Ethics component](#11-ethics-component)
+- [Appendix A - Kanban Board](#appendix-a---kanban-board)
+
+---
+
+## 1. Selected problem and proposed solution
+
+### 1.1 Selected problem
+Newcomers to campus often struggle to navigate buildings and find specific classrooms quickly. This creates stress, late arrivals, and a poor first weeks experience. Busy students also lose time moving between buildings when schedules are tight.
+
+**Why this matters**
+- Late arrivals + stress for newcomers  
+- Time waste for advanced/busy students  
+- Visitors have a weak first-time campus experience  
+
+### 1.2 Proposed solution (overview)
+A campus-aware map app that supports:
+- Room/building search  
+- Route guidance (A -> B inside campus)  
+- Place discovery by category (Food / Study / Services)  
+- Favorites  
+- Basic schedule/classes integration (optional) to reduce tool-switching  
+- (Future) Accessibility routes, visitor mode, and ratings/filters  
+
+### 1.3 What makes it different from current alternatives
+Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
+- time-consuming and inconsistent  
+- not campus-aware (indoor paths, entrances, shortcuts)  
+- not integrated with schedule/location context  
+
+---
+
+## 2. Business model and value proposition
+
+### 2.1 Revenue model (how this can be sustainable)
+**Primary (B2B)**  
+- University sponsorship/licensing: the university funds the app as a student success + campus experience tool.
+
+**Secondary (partnerships, optional)**  
+- Local business partnerships (if allowed): promoted listings or student discounts for nearby food/coffee spots (clearly labeled and optional).
+
+### 2.2 Value proposition (who benefits + why)
+**For newcomers / exchange students**
+- “Get to my classroom fast without anxiety”
+- “I don’t need to rely on asking others”
+
+**For busy students**
+- “I can plan my day and move efficiently”
+- “I can quickly find study/food options near my route”
+
+**For visitors**
+- “I can reach a destination inside campus without knowing the campus”
+
+---
+
+## 3. PAS (Problems-Alternatives-Solutions) Diagram/List
+
+<img width="2500" height="1200" alt="PAS 1" src="https://github.com/user-attachments/assets/f77f1992-39da-40dc-9242-507a306bdd12" />
+<img width="2500" height="1200" alt="PAS 2" src="https://github.com/user-attachments/assets/222e42cb-923d-445b-84e8-51e5dc2f1ec6" />
+
+**Diagram link (Canva):** https://www.canva.com/design/DAHBPzrvxqU/BxXaoopeQEyvk9QcUHURMA/edit
+
+---
+
+## 4. Context Canvas
+
+<img width="2397" height="1275" alt="Context Canvas" src="https://github.com/user-attachments/assets/0719e2a0-d422-4a9b-a072-968212be8e7c" />
+
+---
+
+## 5. Personas
+
+### 5.1 Prospective Personas (2)
+#### William Pollock - Persona 1 (Carolina Gómez)
+<img width="1800" height="1636" alt="Carolina Persona" src="https://github.com/user-attachments/assets/9c4d6346-69f6-4a79-aa53-ff8687550871" />
+
+#### Daniel Reales - Persona 2 (Claire)
+<img width="1521" height="1636" alt="Claire Persona" src="https://github.com/user-attachments/assets/7fa32d99-494c-4110-b0f6-89354d4aedf5" />
+
+### 5.2 Analytics Persona (1)
+#### William Pollock - Persona 3 (Martina Martínez)
+<img width="1521" height="1636" alt="Martina Analytics Persona" src="https://github.com/user-attachments/assets/96bb6529-9358-4b52-a3c5-26b7149d0734" />
+
+---
+
+## 6. Empathy Maps
+
+### 6.1 William Pollock - 1st semester student
+<img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/c900258a-238b-4236-9964-322d3dec5ddb" />
+
+
+| **WHO are we empathizing with?** | Answer |
+|---|---|
+| Who is the person they want to understand? | We're trying to understand a 1st semester student who is adapting to university life. |
+| What is the situation they are in? | They're struggling due to the fact that they are not familiar with the university and its infrastructure. | 
+| What is their role in the situation? | Their role is trying to find help by asking other students and the monis. |
+
+| **What do they need to DO?** | Answer |
+|---|---|
+| What do they need to do differently? | Something they could try is being more outgoing and willing to ask other people where they can find their classes. |
+| What job(s) do they want or need to get done? | Their main job is to get to know the campus better and to be able to get to class on time. | 
+| What decision(s) do they need to make? | Asking other people, seeing if they should wake up earlier (to have more time to find their classes) or staying after classes to walk around the campus. |
+| How will we know they were succesful? | When they're able to recognize where their classes are and being able to get to each one on time. |
+
+| **What do they SEE?** | Answer |
+|---|---|
+| What do they see in the marketplace? | They see the opportunity of an app that could guide them to their classes (and other places outside campus) in the quickest time possible. |
+| What do they see in their immediate environment? | They see a lot of big buildings, each one with people constantly going in and out to their other classes.| 
+| What do they see others saying and doing? | They see other people going to their classes without any help (and they could also see other new people who are in the same spot as them).|
+| What are they watching and reading? | They're reading the signs on each building (to see their names). |
+
+| **What do they SAY?** | Answer |
+|---|---|
+| What have we heard them say? | "Where do I need to go now?" "What time is it?"  |
+| What can we imagine them saying? | "Am I already late?" "Should I ask for help?"| 
+
+| **What do they DO?** | Answer |
+|---|---|
+| What do they do today? |  When they arrive to the university, they try to look for the classroom they need to go to, but after trying on their own, they fail. They eventually get to the classroom late.|
+| What behavior have we observed? | Shyness (they took too long to ask someone else), and a lack of awareness (they could've arrived earlier to university to have more time to look for their classroom.)| 
+| What can we imagine them doing? | Reading all the signs they can find, asking other classmates/monis, running around different floors to find their classroom, etc.|
+
+| **What do they HEAR?** | Answer |
+|---|---|
+| What are they hearing others say? |  "Are you also late for class?" "I might get there late, sorry"|
+| What are they hearing from friends? | "I don't know where the classroom is either" "The classroom is over here, follow me"| 
+| What are they hearing from colleagues? | "Do you need help getting to your classroom? I could help you"|
+| What are they hearing second-hand? | "They seem so lost, do they know where to go?"|
+
+| **What do they THINK and FEEL?** | Answer |
+|---|---|
+| **PAINS**: What are their fears, frustrations, and anxieties? | Feeling lost, getting late to class (they feel like they're going to leave a bad impression on the teachers and the other students), thinking that they'll never recognize their classrooms. |
+| **GAINS**: What are their wants, needs, hopes and dreams? | Being able to arrive to university and go directly to their first classroom, without having to ask anyone else for help/directions.|
+| What other thoughts and feelings might motivate their behavior? | Being confident that they will eventually memorize their schedules and get to class as soon as possible.|
+
+### 6.2 Adrien Le Berre - Exchange student
+![Empathy Map Exchange Student](https://github.com/Vactar94/Mobile-App/blob/main/empathy_map_exchange_student.png)
+
+| **WHO are we empathizing with?** | Answer |
+|---|---|
+| Who is the person they want to understand? | We're trying to understand a **first-semester exchange student at Uniandes (Universidad de los Andes, Colombia)** who is adapting to university life in a new country. |
+| What is the situation they are in? | They're struggling because they are **not familiar with the Uniandes campus, its buildings, and its infrastructure**, and they are also adapting to a new culture and language. | 
+| What is their role in the situation? | Their role is trying to find their classrooms and navigate campus, often by asking other students and the monis for help. |
+
+| **What do they need to DO?** | Answer |
+|---|---|
+| What do they need to do differently? | Something they could try is asking for help earlier, preparing their routes in advance, and arriving to campus earlier. |
+| What job(s) do they want or need to get done? | Their main job is to get to know the Uniandes campus better and to be able to get to class on time. | 
+| What decision(s) do they need to make? | Asking other people, deciding if they should wake up earlier to have more time to find their classes, or staying after classes to walk around campus. |
+| How will we know they were succesful? | When they're able to recognize where their classes are and can get to each one on time without stress. |
+
+| **What do they SEE?** | Answer |
+|---|---|
+| What do they see in the marketplace? | They see the opportunity for a campus navigation app that could guide them to their classes in the quickest way possible. |
+| What do they see in their immediate environment? | They see many large buildings, crowded pathways, and students constantly moving between classes.| 
+| What do they see others saying and doing? | They see other students going to their classes confidently without help, and some new students who look just as lost as they are.|
+| What are they watching and reading? | They're reading the signs on each building, room numbers, and their class schedule on their phone. |
+
+| **What do they SAY?** | Answer |
+|---|---|
+| What have we heard them say? | "Where is this classroom?" "What time is it?"  |
+| What can we imagine them saying? | "Am I already late?" "Should I ask for help?"| 
+
+| **What do they DO?** | Answer |
+|---|---|
+| What do they do today? | When they arrive at Uniandes, they try to look for the classroom on their own, get confused, and eventually arrive late after asking for help.|
+| What behavior have we observed? | Shyness (they take too long to ask someone), stress, and a lack of awareness about how much time it takes to move across campus.| 
+| What can we imagine them doing? | Reading all the signs they can find, asking classmates and monis, running between buildings, and going up and down different floors to find their classroom.|
+
+| **What do they HEAR?** | Answer |
+|---|---|
+| What are they hearing others say? | "Are you also late for class?" "I might get there late, sorry."|
+| What are they hearing from friends? | "I don't know where the classroom is either." "Follow me, I think it's over here."| 
+| What are they hearing from colleagues? | "Do you need help getting to your classroom? I can show you."|
+| What are they hearing second-hand? | "They look so lost." "Exchange students always struggle at first."|
+
+| **What do they THINK and FEEL?** | Answer |
+|---|---|
+| **PAINS**: What are their fears, frustrations, and anxieties? | Feeling lost on campus, arriving late to class, being judged by teachers and classmates, and worrying they will never learn where everything is. |
+| **GAINS**: What are their wants, needs, hopes and dreams? | Being able to arrive at Uniandes and go directly to their classroom confidently without asking for directions.|
+| What other thoughts and feelings might motivate their behavior? | Wanting to feel independent and confident, and believing that with time they will memorize the campus and their schedule.|
+
+### 6.3 Nicolás Godoy - 8th semester busy student
+<img width="579" height="706" alt="EM Nicolas G" src="https://github.com/user-attachments/assets/b59b4f4c-4f43-41d9-a3d6-6764b9a19dac" />
+
+### WHO are we empathizing with?
+
+| | Answer |
+|---|---|
+| **Who is the person we want to understand?** | An 8th semester student at Uniandes who is very busy with her thesis project and extracurricular activities. |
+| **What is the situation they are in?** | She is experiencing activity overload and needs to optimize her travel time between classes, project meetings, library, and administrative offices. |
+| **What is their role in the situation?** | Her role is to efficiently manage her limited time while completing multiple academic and professional responsibilities simultaneously. |
+
+### What do they need to DO?
+
+| | Answer |
+|---|---|
+| **What do they need to do differently?** | Better plan her daily routes, find available study spaces quickly, and reduce time wasted searching for places on campus. |
+| **What job(s) do they want or need to get done?** | Optimize her travel between multiple campus locations, find available study rooms without wasting time, and arrive on time to important meetings. |
+| **What decision(s) do they need to make?** | Decide which route to take to arrive faster, which study spaces to use based on availability and proximity, and whether she has enough time between activities. |
+| **How will we know they were successful?** | When she manages to fulfill all her daily activities without being late, reducing stress from commuting and maximizing her productive time. |
+
+### What do they SEE?
+
+| | Answer |
+|---|---|
+| **What do they see in the marketplace?** | She sees the opportunity for a tool that integrates campus navigation with her academic schedule to optimize her commutes and find services quickly. |
+| **What do they see in their immediate environment?** | She sees students running between buildings, occupied study rooms, long lines at cafeterias, and classmates who also look stressed about time. |
+| **What do they see others saying and doing?** | She sees other advanced students using shortcuts between buildings, saving favorite places on their phones, and coordinating meetings based on location. |
+| **What are they watching and reading?** | She constantly reads her schedule on her phone, checks WhatsApp messages from project groups, and consults Google Maps for off-campus locations. |
+
+### What do they SAY?
+
+| | Answer |
+|---|---|
+| **What have we heard them say?** | "I don't have time for this", "Where is there an available room?", "How long does it take from here to building X?", "I need to eat something quick between classes". |
+| **What can we imagine them saying?** | "I wish there was an app that told me where things are on campus", "I waste so much time looking for places", "I need to get to my next meeting in 10 minutes". |
+
+### What do they DO?
+
+| | Answer |
+|---|---|
+| **What do they do today?** | She constantly checks her schedule, walks fast between buildings, physically searches for available study rooms, and coordinates meetings without considering distances between locations. |
+| **What behavior have we observed?** | Time anxiety, constant multitasking (walking while checking her phone), frustration when she can't find available spaces, and tendency to skip meals due to lack of time. |
+| **What can we imagine them doing?** | Searching Google Maps for locations within campus, asking others about available places, saving notes on her phone about important locations, using multiple apps for different campus tasks. |
+
+### What do they HEAR?
+
+| | Answer |
+|---|---|
+| **What are they hearing others say?** | "The meeting is in 15 minutes at ML building", "There are no available rooms at SD", "Do you know where X's office is?", "I was late again". |
+| **What are they hearing from friends?** | "We need to optimize schedules better", "Use this shortcut between buildings", "We should meet somewhere more central". |
+| **What are they hearing from colleagues?** | "We need a better way to organize meeting spaces", "I always arrive late because the campus is so big", "I didn't know that place existed". |
+| **What are they hearing second-hand?** | "Senior students are always stressed", "She's always running from one place to another", "We need better campus navigation tools". |
+
+### What do they THINK and FEEL?
+
+| | Answer |
+|---|---|
+| **PAINS: What are their fears, frustrations, and anxieties?** | Frustration from wasting time on unnecessary commutes, anxiety about being late to important meetings, stress from not finding available spaces when needed, feeling of inefficiency in time management, worry about not being able to fulfill all responsibilities. |
+| **GAINS: What are their wants, needs, hopes and dreams?** | Being able to plan her daily routes efficiently, quickly find available study spaces and services, significantly reduce time wasted in transit, feel in control of her schedule, be able to fulfill all responsibilities without excessive stress. |
+| **What other thoughts and feelings might motivate their behavior?** | Desire to graduate successfully, ambition to make the most of her last months at university, need to maintain good academic performance, motivation to complete her thesis project outstandingly, aspiration to balance academic and personal life efficiently. |
+
+---
+
+## 7. Business Questions (14)
+
+| ID | Type | Business question |
+|---|---|---|
+| BQ1 | 1 | How many users download the app per semester?|
+| BQ2 | 1 |  |
+| BQ3 | 2 | What are the students' moving patterns around the campus? |
+| BQ4 | 2 | What are the places students visit/avoid the most?|
+| BQ5 | 2 | Which type of student spends the most time on the app? |
+| BQ6 | 2 | What are the main features used in the long term? |
+| BQ7 | 3 | How does the student discover the app (QR code, given by university, searching on internet, other students)? |
+| BQ8 | 3 | What are the most problematic integrations? | 
+| BQ9 | 3 | Which features of the app are rarely or never used by students?|
+| BQ10 | 3 |  |
+| BQ11 | 4 | What predictive insights can we derive from students' route data to recommend personalized shortcuts or alternative paths? |
+| BQ12 | 4 |  |
+| BQ13 | 5 (1, 3, & 4) | How can we leverage user behavior analytics and telemetry data to predict peak campus navigation times and proactively optimize app performance while improving route recommendations? |
+| BQ14 | 5 |  |
+
+---
+
+## 8. VD Map
+
+
+
+---
+
+## 9. Functional Scenarios
+
+---
+
+## 10. Quality Scenarios
+
+---
+
+## 11. Ethics component
+
+### 11.1 Ethics deliverable link
+- **Ethics video:** 
+
+---
+
+## Appendix A - Kanban Board
+
+### Link: https://github.com/users/w-pollock/projects/1/views/10
+
+---
