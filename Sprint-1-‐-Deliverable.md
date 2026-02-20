@@ -7,8 +7,8 @@
 - [6. Empathy Maps](#6-empathy-maps)
 - [7. Business Questions (14)](#7-business-questions-14)
 - [8. VD Map](#8-vd-map)
-- [9. Functional Scenarios](#9-functional-scenarios)
-- [10. Quality Scenarios](#10-quality-scenarios)
+- [9. Functional Scenarios (8)](#9-functional-scenarios-8)
+- [10. Quality Scenarios (8)](#10-quality-scenarios-8)
 - [11. Ethics component](#11-ethics-component)
 - [Appendix A - Kanban Board](#appendix-a---kanban-board)
 
@@ -281,11 +281,11 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 
 ---
 
-## 9. Functional Scenarios
+## 9. Functional Scenarios (8)
 
 ---
 
-## 10. Quality Scenarios
+## 10. Quality Scenarios (8)
 
 ### QS1 – Navigation under intermittent connectivity
 
