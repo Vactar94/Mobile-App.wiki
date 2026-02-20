@@ -287,6 +287,56 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 
 ## 10. Quality Scenarios
 
+### QS1 – Navigation under intermittent connectivity
+
+- **Scenario name:** Navigation under intermittent connectivity  
+- **Quality attributes involved:** Availability, performance, reliability, usability  
+- **App status and context:**  
+  The app is showing a route to a classroom; the student is walking inside a building where Wi‑Fi/mobile signal goes up and down.  
+- **Changes in the context (includes what the persona is doing):**  
+  The connection is lost and recovered several times as the user moves between floors and corridors.  
+- **System reaction to the changes in the context:**  
+  The app keeps the current route visible using cached data, does not freeze or crash, and when connectivity is back it updates ETA and route if there is a better path, without blank screens or endless loaders. 
+
+---
+
+### QS2 – First launch with no connectivity
+
+- **Scenario name:** First launch with no connectivity  
+- **Quality attributes involved:** Availability, usability  
+- **App status and context:**  
+  It is the student’s first semester; they open the app for the first time in a basement with no signal. There is no previous data stored on the device.  
+- **Changes in the context (includes what the persona is doing):**  
+  The app detects there is no network connection on that very first launch.  
+- **System reaction to the changes in the context:**  
+  It shows a clear message explaining that it needs to connect at least once to download the base campus map, offers a retry when network is available, and avoids staying on an empty screen or infinite loading state. 
+
+---
+
+### QS3 – Route request fails due to connectivity loss
+
+- **Scenario name:** Route request fails due to connectivity loss  
+- **Quality attributes involved:** Reliability, usability  
+- **App status and context:**  
+  The app is on the main screen; the student requests “route to ML‑512” right after leaving a building.  
+- **Changes in the context (includes what the persona is doing):**  
+  The network connection drops exactly when the route request is sent to the backend.  
+- **System reaction to the changes in the context:**  
+  It safely cancels the request, shows a specific message indicating the route could not be calculated due to lack of connectivity, offers a retry option, and if there are recent routes to the same destination, proposes reusing a cached one. 
+
+---
+
+### QS4 – Classroom search under time pressure
+
+- **Scenario name:** Classroom search under time pressure  
+- **Quality attributes involved:** Usability, performance  
+- **App status and context:**  
+  During the first week, a student has 5 minutes to get to class and opens the app to search for “SD‑702” without knowing the exact code format.  
+- **Changes in the context (includes what the persona is doing):**  
+  The user types incomplete or noisy input (“sd702”, “sd 702”, course name).  
+- **System reaction to the changes in the context:**  
+  The search tolerates those errors, shows relevant suggestions within a few seconds, clearly displays building and floor, and allows starting navigation in one or two taps, reducing the chance of arriving late.
+
 ---
 
 ## 11. Ethics component
