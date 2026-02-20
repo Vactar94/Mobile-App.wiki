@@ -259,7 +259,7 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 | ID | Type | Business question |
 |---|---|---|
 | BQ1 | 1 | How many users download the app per semester?|
-| BQ2 | 1 |  |
+| BQ2 | 1 | What is the average app launch time and screen loading time across devices? |
 | BQ3 | 2 | What are the students' moving patterns around the campus? |
 | BQ4 | 2 | What are the places students visit/avoid the most?|
 | BQ5 | 2 | Which type of student spends the most time on the app? |
@@ -267,11 +267,11 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 | BQ7 | 3 | How does the student discover the app (QR code, given by university, searching on internet, other students)? |
 | BQ8 | 3 | What are the most problematic integrations? | 
 | BQ9 | 3 | Which features of the app are rarely or never used by students?|
-| BQ10 | 3 |  |
+| BQ10 | 3 | For underused features, what are the common user paths before abandoning them? |
 | BQ11 | 4 | What predictive insights can we derive from students' route data to recommend personalized shortcuts or alternative paths? |
-| BQ12 | 4 |  |
+| BQ12 | 4 | How can aggregated, anonymized route heatmaps help the university improve campus planning? |
 | BQ13 | 5 (1, 3, & 4) | How can we leverage user behavior analytics and telemetry data to predict peak campus navigation times and proactively optimize app performance while improving route recommendations? |
-| BQ14 | 5 |  |
+| BQ14 | 5 (2, 3, & 4)| How can we use navigation behavior, feature adoption, and route popularity to design smarter recommendations and new services for the university and partners? |
 
 ---
 
