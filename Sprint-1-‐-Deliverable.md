@@ -1,7 +1,7 @@
 ## Table of Contents
 - [1. Selected problem and proposed solution](#1-selected-problem-and-proposed-solution)
 - [2. Business model and value proposition](#2-business-model-and-value-proposition)
-- [3. PAS (Problems-Alternatives-Solutions)](#3-pas-problemsalternativessolutions)
+- [3. PAS (Problems-Alternatives-Solutions)](#3-pas-problems-alternatives-solutions)
 - [4. Context Canvas](#4-context-canvas)
 - [5. Personas](#5-personas)
 - [6. Empathy Maps](#6-empathy-maps)
