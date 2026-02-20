@@ -349,3 +349,12 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 ### Link: https://github.com/users/w-pollock/projects/1/views/10
 
 ---
+
+## Appendix B - Digital Prototype + Feedback
+
+### Prototype Link: https://www.figma.com/make/iHGpFexUWltktXKLQ9IWtO/Campus-Navigation-App-Prototype?p=f
+
+### Feedback
+
+
+- 
