@@ -334,6 +334,7 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 - **System reaction to the changes in the context:**  
   The search tolerates those errors, shows relevant suggestions within a few seconds, clearly displays building and floor, and allows starting navigation in one or two taps, reducing the chance of arriving late.
 
+---
 
 ## 11. Ethics component
 
