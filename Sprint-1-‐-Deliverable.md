@@ -11,7 +11,7 @@
 - [10. Quality Scenarios (8)](#10-quality-scenarios-8)
 - [11. Ethics component](#11-ethics-component)
 - [Appendix A - Kanban Board](#appendix-a---kanban-board)
-- [Appendix B - Digital Prototype + Feedback](#appendix-b---digital-prototype-+-feedback)
+- [Appendix B - Digital Prototype + Feedback](#appendix-b---digital-prototype--feedback)
 
 ---
 
