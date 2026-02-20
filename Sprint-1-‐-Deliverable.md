@@ -298,7 +298,6 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 - **System reaction to the changes in the context:**  
   The app keeps the current route visible using cached data, does not freeze or crash, and when connectivity is back it updates ETA and route if there is a better path, without blank screens or endless loaders. 
 
----
 
 ### QS2 – First launch with no connectivity
 
@@ -311,7 +310,6 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 - **System reaction to the changes in the context:**  
   It shows a clear message explaining that it needs to connect at least once to download the base campus map, offers a retry when network is available, and avoids staying on an empty screen or infinite loading state. 
 
----
 
 ### QS3 – Route request fails due to connectivity loss
 
@@ -324,7 +322,6 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 - **System reaction to the changes in the context:**  
   It safely cancels the request, shows a specific message indicating the route could not be calculated due to lack of connectivity, offers a retry option, and if there are recent routes to the same destination, proposes reusing a cached one. 
 
----
 
 ### QS4 – Classroom search under time pressure
 
@@ -337,7 +334,6 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 - **System reaction to the changes in the context:**  
   The search tolerates those errors, shows relevant suggestions within a few seconds, clearly displays building and floor, and allows starting navigation in one or two taps, reducing the chance of arriving late.
 
----
 
 ## 11. Ethics component
 
