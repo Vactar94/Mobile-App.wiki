@@ -335,6 +335,53 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 - **System reaction to the changes in the context:**  
   The search tolerates those errors, shows relevant suggestions within a few seconds, clearly displays building and floor, and allows starting navigation in one or two taps, reducing the chance of arriving late.
 
+
+### QS5 – Timetable access while offline
+
+- **Scenario name:** Timetable access while offline  
+- **Quality attributes involved:** Availability, reliability, usability  
+- **App status and context:**  
+  The student opens the timetable section while inside a lecture hall with no connectivity. The timetable had been previously synchronized.  
+- **Changes in the context (includes what the persona is doing):**  
+  The device cannot reach the server to check for updates.  
+- **System reaction to the changes in the context:**  
+  The app displays the locally cached timetable immediately, shows a subtle indicator that the data may be outdated, and automatically refreshes it when connectivity is restored without interrupting the user.  
+
+
+### QS6 – Profile update queued offline
+
+- **Scenario name:** Profile update queued offline  
+- **Quality attributes involved:** Reliability, data integrity, usability  
+- **App status and context:**  
+  A student edits their profile information (photo, contact details) while connected to a weak network.  
+- **Changes in the context (includes what the persona is doing):**  
+  Connectivity is lost before the update request reaches the server.  
+- **System reaction to the changes in the context:**  
+  The app saves the changes locally, informs the user that the update will be synchronized later, prevents data loss, and completes the upload automatically when the connection becomes available, notifying the user of success.  
+
+
+### QS7 – Restaurant list loading with slow network
+
+- **Scenario name:** Restaurant list loading with slow network  
+- **Quality attributes involved:** Performance, usability, availability  
+- **App status and context:**  
+  The student opens the campus restaurants section during peak hours when the network is congested.  
+- **Changes in the context (includes what the persona is doing):**  
+  Data retrieval from the server is significantly delayed.  
+- **System reaction to the changes in the context:**  
+  The app quickly displays cached restaurant names and locations, progressively loads updated details as they arrive, shows loading placeholders instead of blank areas, and remains responsive throughout the process.  
+
+
+### QS8 – Notification of classroom change during navigation
+
+- **Scenario name:** Notification of classroom change during navigation  
+- **Quality attributes involved:** Reliability, usability, responsiveness  
+- **App status and context:**  
+  The student is actively following a route to a classroom using the navigation feature.  
+- **Changes in the context (includes what the persona is doing):**  
+  The university system updates the classroom location for the course, and the device regains connectivity at that moment.  
+- **System reaction to the changes in the context:**  
+  The app receives the update, notifies the student of the change in a non-intrusive way, recalculates the route automatically, and provides clear directions to the new destination without forcing the user to restart navigation.  
 ---
 
 ## 11. Ethics component
