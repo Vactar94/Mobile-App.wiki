@@ -551,6 +551,12 @@ https://youtu.be/d_WNZboFcA8
 
 ### Prototype Link: https://www.figma.com/make/iHGpFexUWltktXKLQ9IWtO/Campus-Navigation-App-Prototype?p=f
 
+**Note:** This prototype was made using Figma's 'Make' feature, which uses AI to build website/web app concepts. Based on the initial design (which was made using a human-made prompt), we further modified it by giving Figma comments related to the AI-generated content. On top of this, we also discussed the final version with some of our classmates from other groups (who gave us the feedback found below). This is in accordance with what is stated in the syllabus:
+
+ 
+<img width="710" height="68" alt="image" src="https://github.com/user-attachments/assets/386a5fb4-d12f-4737-9b02-ca3fb613e969" />
+
+
 ### Feedback
 
 
