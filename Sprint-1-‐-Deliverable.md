@@ -284,6 +284,72 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 
 ## 9. Functional Scenarios (8)
 
+### FS-01 - Find the correct building/room and arrive on time (visitor, no login)
+**Persona:** Carolina Gómez  
+**Execution context (where/when):** Uniandes campus, weekday 7:45am, weak mobile signal, needs to reach “SD-805” for an 8:00am orientation talk  
+**Preconditions:** App installed; location permission granted; user is not logged in
+
+**User action:**
+1. I open the app and type “SD-805” in the search bar.
+2. I select the result “SD - 805”.
+3. I tap **Navigate** and choose **Fastest route**.
+
+**System response:**
+1. The app interprets “SD” and shows the building’s full name, plus a short “SD = …” clarification.
+2. The app displays entrances and asks which one I’m closest to (Main entrance / Side entrance).
+3. The app shows step-by-step directions with landmarks and an ETA, and warns that it can continue in “low connection mode”.
+
+**Outcome:** I get a clear route to the correct entrance and arrive at the right building/room without getting lost.
+
+### FS-02 - Find essential services quickly (bathroom) during an event
+**Persona:** Carolina Gómez  
+**Execution context (where/when):** Uniandes campus, 10:30am during an event break, in a hurry, unfamiliar area  
+**Preconditions:** App installed; location available
+
+**User action:**
+1. I tap the **Quick Access** section and choose **Bathrooms**.
+2. I select the nearest bathroom from the list.
+
+**System response:**
+1. The app shows the nearest bathrooms ranked by walking time, with “open/closed” if available.
+2. The app displays the route to the bathroom using indoor-friendly landmarks (entrances, stairs, gates).
+
+**Outcome:** I find a bathroom quickly with minimal confusion.
+
+### FS-03 - Navigate using landmarks when building codes are confusing
+**Persona:** Carolina Gómez  
+**Execution context (where/when):** Uniandes campus, noon, the invitation says “near ML”, she doesn’t recognize building codes  
+**Preconditions:** App installed; location permission granted
+
+**User action:**
+1. I type “ML” in the search bar because that’s what the email says.
+2. I open the building result but I’m still not sure it’s correct.
+3. I tap **Show landmarks/entrances** and then **Navigate**.
+
+**System response:**
+1. The app shows “ML - [full name]” plus a short explanation and a photo/landmark hint (e.g., “main gate near …”).
+2. The app displays entrances and suggests the nearest one based on my location.
+3. The app routes me using landmarks (gate name, cafeteria, statue) instead of only building codes.
+
+**Outcome:** Even without knowing the codes, I can confidently navigate using recognizable campus landmarks.
+
+### FS-04 - Rush to class with a “quick route” and fallback when connectivity drops
+**Persona:** Claire (Exchange student)  
+**Execution context (where/when):** Uniandes campus, weekday 7:57 am, running late to class, intermittent signal  
+**Preconditions:** App installed; location permission granted
+
+**User action:**
+1. I search for “ML-201” (or the class room).
+2. I tap **Navigate to Class**.
+3. If my signal drops, I keep following the route.
+
+**System response:**
+1. The app shows the destination with the closest entrance and a “fastest path” suggestion.
+2. The app displays a simplified route view (big arrows, landmarks, minimal text) for rushing.
+3. If connectivity is lost, the app keeps the route visible and shows a message: “Connection lost, continuing with cached directions.”
+
+**Outcome:** I can still reach class quickly even if the connection becomes unstable.
+
 ---
 
 ## 10. Quality Scenarios (8)
