@@ -370,8 +370,6 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 
 **Outcome:** I grab a quick bite without detouring and arrive at my meeting on time, reducing the stress of choosing between eating and being punctual.
 
----
-
 ### FS-06 - Navigate to next class directly from the synced schedule (exchange student, logged in)
 
 **Persona:** Claire (Exchange student)
@@ -392,7 +390,6 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 
 **Outcome:** I transition between classes smoothly without needing to manually search for room codes, saving me critical minutes as a student still learning the campus layout.
 
----
 
 ### FS-07 - Save a favorite study spot and reuse it later (1st-semester student)
 
@@ -413,8 +410,6 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 3. The app starts navigation to RGA 3rd floor using the same quality of directions as a fresh search (step-by-step, landmarks, ETA).
 
 **Outcome:** I build a personal map of go-to places over the semester, reducing my dependence on searching every time and making campus feel familiar faster.
-
----
 
 ### FS-08 - Review campus navigation analytics to identify high-traffic areas (analytics persona)
 
