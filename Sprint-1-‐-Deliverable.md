@@ -350,6 +350,92 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 
 **Outcome:** I can still reach class quickly even if the connection becomes unstable.
 
+### FS-05 - Find a place to eat between back-to-back classes (busy student)
+
+**Persona:** 8th-semester busy student (from Empathy Map 6.3)
+**Execution context (where/when):** Uniandes campus, Wednesday 11:50am, 10-minute gap before a 12:00pm meeting at the ML building, good connectivity
+**Preconditions:** App installed; user is logged in; location permission granted; schedule synced
+
+**User action:**
+
+1. I open the app and tap the **Explore** section, selecting the **Food** category.
+2. I see a list of nearby options and filter by **< 5 min walk**.
+3. I select a cafe that is on the way to my next destination, and tap **Show on route to ML**.
+
+**System response:**
+
+1. The app displays food places near my current location, ranked by walking distance, showing name, category (cafe, restaurant, food court), and estimated walk time.
+2. The filter narrows results and highlights options that fall along the path between my current position and the ML building.
+3. The app calculates a combined route - a stop at the cafe plus the remaining walk to ML - and shows a total ETA, confirming I will arrive on time.
+
+**Outcome:** I grab a quick bite without detouring and arrive at my meeting on time, reducing the stress of choosing between eating and being punctual.
+
+---
+
+### FS-06 - Navigate to next class directly from the synced schedule (exchange student, logged in)
+
+**Persona:** Claire (Exchange student)
+**Execution context (where/when):** Uniandes campus, Monday 9:50am, class just ended at SD-301, next class at W-201 starts at 10:00am, stable connectivity
+**Preconditions:** App installed; user is logged in; class schedule imported from university system
+
+**User action:**
+
+1. I open the app and go to the **Schedule** tab.
+2. I see my next class (Calculo 2 - W-201, 10:00am) highlighted with a Navigate now button.
+3. I tap **Navigate now**.
+
+**System response:**
+
+1. The app shows today's classes in chronological order, with the current and next classes visually emphasized. Time remaining until the next class (10 min left) is displayed.
+2. For the next class entry, the app pre-resolves the classroom code to building name and floor, and shows an inline estimated walk time from my current location.
+3. The app launches navigation to W-201, using the closest entrance and the fastest walking path, with step-by-step directions.
+
+**Outcome:** I transition between classes smoothly without needing to manually search for room codes, saving me critical minutes as a student still learning the campus layout.
+
+---
+
+### FS-07 - Save a favorite study spot and reuse it later (1st-semester student)
+
+**Persona:** Carolina Gomez
+**Execution context (where/when):** Uniandes campus, Thursday afternoon, first time visiting the library quiet study area on the 3rd floor (building RGA), good connectivity
+**Preconditions:** App installed; user is logged in; location permission granted
+
+**User action:**
+
+1. After arriving at the study area using the app, I tap the **Save to favorites** icon on the destination screen.
+2. I label it Quiet Study - RGA 3rd floor.
+3. Days later, I open the app and go to **My Favorites**, then tap the saved location to navigate there again.
+
+**System response:**
+
+1. The app confirms the location is saved and adds it to My Favorites with the custom label, building code, and floor.
+2. The favorites list shows all saved places with their labels, organized by category (Study, Food, Services, Other), along with the estimated walk time from my current position.
+3. The app starts navigation to RGA 3rd floor using the same quality of directions as a fresh search (step-by-step, landmarks, ETA).
+
+**Outcome:** I build a personal map of go-to places over the semester, reducing my dependence on searching every time and making campus feel familiar faster.
+
+---
+
+### FS-08 - Review campus navigation analytics to identify high-traffic areas (analytics persona)
+
+**Persona:** Martina Martinez (Analytics persona - Campus planning coordinator)
+**Execution context (where/when):** University offices, Tuesday 3:00pm, desktop/web dashboard, stable connection
+**Preconditions:** Logged into the analytics web dashboard with admin credentials; at least 4 weeks of anonymized navigation data available
+
+**User action:**
+
+1. I open the analytics dashboard and select the **Route Heatmap** view for the current semester.
+2. I filter by time range (7:00am - 9:00am, weekdays) to analyze morning rush patterns.
+3. I tap on the highest-traffic corridor to see detailed metrics.
+
+**System response:**
+
+1. The dashboard renders an anonymized heatmap overlay on the campus map, with color intensity representing foot-traffic volume based on aggregated route data.
+2. The filter updates the heatmap in real time, clearly showing bottleneck areas during the selected morning window (e.g., the path between the main entrance and the SD/ML buildings).
+3. The detail panel shows average traversal count, peak times, and a week-over-week trend, with an option to export the data as a CSV report.
+
+**Outcome:** I identify that the main walkway between SD and ML is severely congested during the 7:45-8:15am window, giving me data to propose adding signage for an alternative path or adjusting class start times - directly supporting business questions BQ3, BQ4, and BQ12.
+
 ---
 
 ## 10. Quality Scenarios (8)
