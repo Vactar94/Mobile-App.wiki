@@ -404,4 +404,10 @@ Current alternatives (asking others, signs, generic maps, WhatsApp groups) are:
 ### Feedback
 
 
-- 
+- We should show when restaurants are doing discounts in the app. This could also work as a revenue model if the restaurants let us take a commission fee whenever we show these discounts.
+- The different pages are too inconsistent in terms of design. For example, the schedule page is predominantly yellow and white, while the other pages are just white. We should try to make all of them yellow and white to make our chosen color palette more noticeable.
+- Change the shade of yellow so that it's the exact same one the university uses.
+- Some of the pages look too boring/bland (Someone even said they look like Rappi due to how simple they are).
+- Remove the settings page and integrate it into the search page so that the app is less cluttered.
+- Change the map page placeholder for the actual univeristy map (this might take more time to implement).
+- Change the app logo so that it's more similar to Séneca.
