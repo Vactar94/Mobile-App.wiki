@@ -9,6 +9,6 @@
   - [[Sprint 2 - MS6|Sprint-2-‐-MS6]]
   - [[Sprint 2 - MS7|Sprint-2-‐-MS7]]
   - [[Sprint 2 - MS8|Sprint-2-‐-MS8]]
-  - [[Sprint 2 - Deliverable|Sprint-2---Deliverable]]
+  - [[Sprint 2 - Deliverable|Sprint-2-‐-Deliverable]]
 - [[Sprint 3]]
 - [[Sprint 4]]
