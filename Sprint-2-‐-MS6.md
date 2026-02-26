@@ -4,7 +4,7 @@ From now on, our group **(Group 37)** will consist of 3 members (we were origina
 - **Daniel Reales**
 - **William Pollock**
 
-Also, the three of us will only work on 1 app from now on: **Kotlin**
+Also, the three of us will only work on 1 app: **Kotlin**
 
 ---
 
