@@ -61,15 +61,15 @@ Our colour palette is designed to balance **clarity, accessibility, and institut
 
 <img width="1000" height="600" alt="Color Palette for App" src="https://github.com/user-attachments/assets/885e427c-09ac-4537-8cfd-45751ac6cfa2" />
 
-- **Dim Grey — `#7A7265`**  
+- **Dim Grey - `#7A7265`**  
   Used for secondary backgrounds, subtle containers, and supporting UI elements.
-- **Graphite — `#433E3F`**  
+- **Graphite - `#433E3F`**  
   Used for dark surfaces, text emphasis, and interface contrast.
-- **Onyx — `#0C1713`**  
+- **Onyx - `#0C1713`**  
   Used for strong contrast areas, important headers, and high-priority visual anchors.
-- **White — `#FEFFFE`**  
+- **White - `#FEFFFE`**  
   Used as the primary light background to keep screens clean, readable, and uncluttered.
-- **Sunbeam Yellow — `#FEED00`**  
+- **Sunbeam Yellow - `#FEED00`**  
   Used to represent the university's colors.
 
 **Rationale**
