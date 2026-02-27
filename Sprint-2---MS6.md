@@ -108,6 +108,12 @@ We use icons to reduce friction and support quick recognition.
 
 **Key icon categories**
 
+- **App launcher icon (Adaptive Icon):** the main app identity shown on the home screen. We plan to use a simple, high-contrast mark derived from the Uniandes-inspired palette.
+- **Action icons (App bar / contextual actions):** search, filter, favorites/saved places, settings.
+- **Navigation icons:** bottom navigation or tab icons for key sections (Map, Search/Discover, Saved, Info).
+- **Map markers and POI category icons:** building, entrances, bathrooms, coffee/food, study areas, accessibility-related services, and event points.
+- **State icons:** route status (walking, stairs, accessible route), open/closed (if available), warnings/notes.
+
 **Rationale**
 
 **Image usage**
