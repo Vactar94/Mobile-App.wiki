@@ -116,8 +116,13 @@ We use icons to reduce friction and support quick recognition.
 
 **Rationale**
 
-**Image usage**
+- Icons reduce cognitive load and make the UI scannable under time pressure.
+- A consistent icon set improves learnability: users can reuse the same mental model across screens.
+- For a map-centered experience, recognizable markers and categories are essential for quick discovery.
 
+Just like with the fonts, we will use **Google Fonts** to find icons that we can import into Android Studio (we haven't decided the ones we're going to pick):
+
+<img width="1323" height="402" alt="image" src="https://github.com/user-attachments/assets/a0ab9b20-6c4f-4d71-ab7c-de6f4b7c2e2a" />
 
 ---
 
