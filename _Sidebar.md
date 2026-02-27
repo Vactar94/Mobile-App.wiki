@@ -1,7 +1,7 @@
 ## Navigation
 - [Home](Home)
 - [Sprint 1](Sprint-1)
-  - [Sprint 1 - MS2](Sprint-1---MS2)
+  - [Sprint 1 - MS2](Sprint-1-‐-MS2)
   - [Sprint 1 - MS3](Sprint-1---MS3)
   - [Sprint 1 - MS4](Sprint-1---MS4)
   - [Sprint 1 - Deliverable](Sprint-1-‐-Deliverable)
