@@ -214,7 +214,7 @@ Each view applies the design system defined earlier (color palette, typography, 
 
 ### 4.2 Home view
 
-PONER IMAGEN AQUI
+<img width="352" height="785" alt="image" src="https://github.com/user-attachments/assets/12783dc9-f0ef-4f7f-8981-6582bc9229c8" />
 
 Description:
 
