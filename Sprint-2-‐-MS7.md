@@ -189,9 +189,11 @@ These navigation patterns reduce the learning curve for new users.
 
 ## 4. Native UI Prototype
 
-Based on the UI/UX design decisions defined previously, we implemented a native Android prototype.
+Based on the UI/UX design decisions defined previously, we implemented 6 mockups. We were originally implementing a native prototype with 6 views, but based on the following teams announcement we have permission to do mockups for this week:
 
-Since our group has **3 members**, we implemented **6 views (2 × number of members)** as required.
+<img width="1135" height="447" alt="image" src="https://github.com/user-attachments/assets/313c3ec3-3db7-418d-bb42-a39b9d3b380f" />
+
+Since our group has **3 members**, we implemented **6 views**.
 
 ---
 
