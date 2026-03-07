@@ -189,11 +189,14 @@ These navigation patterns reduce the learning curve for new users.
 
 ## 4. Native UI Prototype
 
-Based on the UI/UX design decisions defined previously, we implemented 6 mockups. We were originally implementing a native prototype with 6 views, but based on the following teams announcement we have permission to do mockups for this week:
+Based on the UI/UX design decisions defined previously, we implemented 6 mockups. We were originally implementing a native prototype with 6 views, but based on the following Teams announcement we have permission to do mockups for this week:
 
 <img width="1135" height="447" alt="image" src="https://github.com/user-attachments/assets/313c3ec3-3db7-418d-bb42-a39b9d3b380f" />
 
 Since our group has **3 members**, we implemented **6 views**.
+
+[Figma Link 1](https://www.figma.com/design/Sh8q0hpTY4frvoER026u6p/MS7?node-id=13-2&t=SJX2e3gvLpLApJzv-1)<br>
+[Figma Link 2](https://www.figma.com/design/mfFQRYaZTdoMJtLYaXY83V/MS7-2?node-id=2002-21&t=9zuXuDPfSDcAnXqK-1)
 
 ---
 
