@@ -265,7 +265,7 @@ Key elements:
 
 ### 4.5 Location details view - Nicolás Godoy
 
-PONER IMAGEN AQUI
+<img width="352" height="785" alt="image" src="https://github.com/user-attachments/assets/cc1e8293-a053-47b0-8c7f-2e24e4e1079a" />
 
 Description:
 
