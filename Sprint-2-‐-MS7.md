@@ -212,7 +212,7 @@ Each view applies the design system defined earlier (color palette, typography, 
 
 ---
 
-### 4.2 Home view
+### 4.2 Home view -  William Pollock
 
 <img width="352" height="785" alt="image" src="https://github.com/user-attachments/assets/12783dc9-f0ef-4f7f-8981-6582bc9229c8" />
 
@@ -229,7 +229,7 @@ Key elements:
 
 ---
 
-### 4.3 Search view
+### 4.3 Search view - William Pollock
 
 PONER IMAGEN AQUI
 
@@ -245,7 +245,7 @@ Key elements:
 
 ---
 
-### 4.4 Map view
+### 4.4 Map view - Nicolás Godoy
 
 PONER IMAGEN AQUI
 
@@ -257,11 +257,10 @@ Key elements:
 
 - Campus map
 - Location markers
-- Route visualization
 
 ---
 
-### 4.5 Location details view
+### 4.5 Location details view - Nicolás Godoy
 
 PONER IMAGEN AQUI
 
@@ -278,7 +277,7 @@ Key elements:
 
 ---
 
-### 4.6 Favorites view
+### 4.6 Favorites view - Daniel Reales
 
 PONER IMAGEN AQUI
 
@@ -293,7 +292,7 @@ Key elements:
 
 ---
 
-### 4.7 Settings view
+### 4.7 Settings view - Daniel Reales
 
 PONER IMAGEN AQUI
 
