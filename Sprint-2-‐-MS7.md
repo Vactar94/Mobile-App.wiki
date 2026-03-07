@@ -247,7 +247,7 @@ Key elements:
 
 ### 4.4 Map view - Nicolás Godoy
 
-PONER IMAGEN AQUI
+<img width="352" height="785" alt="image" src="https://github.com/user-attachments/assets/bea2209f-a909-407a-96fb-8c1f2d6a7ffc" />
 
 Description:
 
