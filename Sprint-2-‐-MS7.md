@@ -275,7 +275,6 @@ Key elements:
 
 - Location name
 - Description
-- Route button
 - Nearby services
 
 ---
