@@ -234,7 +234,8 @@ Key elements:
 
 ### 4.3 Search view - William Pollock
 
-PONER IMAGEN AQUI
+<img width="352" height="785" alt="image" src="https://github.com/user-attachments/assets/fcb80850-4376-43c7-926b-5764cbaa0a93" />
+
 
 Description:
 
@@ -281,7 +282,8 @@ Key elements:
 
 ### 4.6 Favorites view - Daniel Reales
 
-PONER IMAGEN AQUI
+<img width="352" height="785" alt="image" src="https://github.com/user-attachments/assets/04f7325d-cb43-49a1-b1d9-5d35458cf4c6" />
+
 
 Description:
 
@@ -296,7 +298,7 @@ Key elements:
 
 ### 4.7 Settings view - Daniel Reales
 
-PONER IMAGEN AQUI
+<img width="352" height="785" alt="image" src="https://github.com/user-attachments/assets/abfd37cf-ef2e-4760-925d-b3407ca5e7d2" />
 
 Description:
 
@@ -304,6 +306,5 @@ The settings screen allows users to customize basic preferences.
 
 Key elements:
 
-- Language selection
 - Notification settings
-- Account preferences (optional)
+- Account preferences
