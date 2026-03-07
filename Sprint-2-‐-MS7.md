@@ -103,7 +103,7 @@ The palette combines neutral tones with the Uniandes yellow to create visual hie
 | Dim Grey | #7A7265 | Background surfaces |
 | Graphite | #433E3F | Text and UI contrast |
 | Onyx | #0C1713 | Strong contrast areas |
-| White | #FFFFFF | Primary background |
+| White | #FEFFFE | Primary background |
 | Sunbeam Yellow | #FEED00 | Represent university colors |
 
 <img width="1000" height="600" alt="Color Palette for App" src="https://github.com/user-attachments/assets/885e427c-09ac-4537-8cfd-45751ac6cfa2" />
