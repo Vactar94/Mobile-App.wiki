@@ -273,7 +273,7 @@ The following views were implemented in Kotlin:
 
 **Implemented by:** William Pollock
 
-![IMAGEN DEL HOME VIEW](PONER_IMAGEN_AQUI)
+<img width="367" height="812" alt="image" src="https://github.com/user-attachments/assets/962c4066-3e05-4d98-97fb-91ca38b55a31" />
 
 **Description:**
 
