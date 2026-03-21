@@ -108,7 +108,8 @@ The following events were defined to support the selected BQs:
 
 The following diagram shows the proposed analytics pipeline:
 
-![AQUI VA EL DIAGRAMA](PONER_IMAGEN_AQUI)
+![data_flow](https://github.com/user-attachments/assets/8ea3ae4f-75de-4155-ae51-6e22bf9314a3)
+
 
 **Flow description:**
 
@@ -151,7 +152,8 @@ The main architectural goals for Sprint 2 are:
 
 The following diagram shows the high-level architecture of the solution:
 
-![PONER EL DIAGRAMA AQUI](PONER_DIAGRAMA_AQUI)
+![architecture](https://github.com/user-attachments/assets/172f680d-3e7a-4e29-b9ba-2fb5daf69d92)
+
 
 **Description:**
 
@@ -176,8 +178,8 @@ The application follows a layered mobile architecture.
 - **Domain / feature logic:** navigation rules, contextual decisions, and smart features
 - **Data layer:** repositories, service adapters, analytics tracker, and external API connections
 
-![EL DIAGRAMA VA AQUI](PONER_DIAGRAMA_AQUI)
 
+![mobile_architecture](https://github.com/user-attachments/assets/6157def8-c6c5-4b06-984c-de4c3cf03674)
 
 
 ### 3.4 Design patterns and tactics
