@@ -413,5 +413,6 @@ Link: https://youtu.be/ARszj7bimug
 
 ### 6.2 Kanban Board
 
+We had to create a new project because Adrien is no longer taking the course and is the owner of this repo. Kanban for this sprint: https://github.com/users/danielrealesp/projects/1
 
 
