@@ -407,4 +407,11 @@ This view stores and displays frequently used places.
 
 ## 6. Ethics Video and Kanban
 
+### 6.1 Ethics Video Link
+
+Link:
+
+### 6.2 Kanban Board
+
+
 
