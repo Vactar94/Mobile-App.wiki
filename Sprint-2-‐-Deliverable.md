@@ -267,7 +267,7 @@ The following views were implemented in Kotlin:
 3. Map view  
 4. Location details view  
 5. Settings view  
-6. Favorites view *(optional if fully implemented)*
+6. Favorites view
 
 
 
@@ -320,7 +320,7 @@ Users can search for buildings, rooms, or services.
 
 **Implemented by:** Nicolás Godoy
 
-![IMAGEN DEL MAP VIEW](PONER_IMAGEN_AQUI)
+<img width="373" height="816" alt="Captura de pantalla 2026-03-20 222656" src="https://github.com/user-attachments/assets/769d6fe6-23f2-4d45-bbff-215a153550ac" />
 
 **Description:**
 
@@ -342,7 +342,7 @@ The map view allows users to explore campus visually and interact with relevant 
 
 **Implemented by:** Nicolás Godoy
 
-![IMAGEN DE LOCATION DETAILS](PONER_IMAGEN_AQUI)
+<img width="363" height="810" alt="Captura de pantalla 2026-03-20 221927" src="https://github.com/user-attachments/assets/45c5f04f-ae0a-4f70-9218-afa21f455462" />
 
 **Description:**
 
@@ -364,7 +364,7 @@ This view presents detailed information for a selected place.
 
 **Implemented by:** Daniel Reales
 
-![IMAGEN DE SETTINGS VIEW](PONER_IMAGEN_AQUI)
+<img width="364" height="809" alt="Captura de pantalla 2026-03-20 222139" src="https://github.com/user-attachments/assets/272f2461-268f-476b-9ba0-abacff1081cb" />
 
 **Description:**
 
@@ -383,11 +383,11 @@ This screen allows the user to manage preferences and initiate account synchroni
 
 
 
-### 5.7 Favorites view (optional)
+### 5.7 Favorites view
 
 **Implemented by:** Daniel Reales
 
-![IMAGEN DE FAVORITES VIEW](PONER_IMAGEN_AQUI)
+<img width="364" height="810" alt="Captura de pantalla 2026-03-20 222110" src="https://github.com/user-attachments/assets/7106aa4d-718c-4dc1-a51f-13b2c37199b8" />
 
 **Description:**
 
