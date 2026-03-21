@@ -5,6 +5,7 @@
 - [3. Architectural Design](#3-architectural-design)
 - [4. Implemented Features](#4-implemented-features)
 - [5. Implemented Views](#5-implemented-views)
+- [6. Ethics Video and Kanban](#6-ethics-video-and-kanban)
 
 ---
 
@@ -401,4 +402,9 @@ This view stores and displays frequently used places.
 **Why it matters:**
 - Improves repeated user flows
 - Can support future personalization and recommendations
+
+---
+
+## 6. Ethics Video and Kanban
+
 
