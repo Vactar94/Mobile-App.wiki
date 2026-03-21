@@ -296,7 +296,7 @@ This view acts as the main entry point of the application and highlights the nex
 
 **Implemented by:** William Pollock
 
-![IMAGEN DEL SEARCH VIEW](PONER_IMAGEN_AQUI)
+<img width="365" height="807" alt="image" src="https://github.com/user-attachments/assets/cb314007-7c74-4414-8205-7ae679539466" />
 
 **Description:**
 
